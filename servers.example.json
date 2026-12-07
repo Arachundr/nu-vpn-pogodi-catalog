@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "built_at": "2026-12-07T00:00:00Z",
+  "ttl_seconds": 1800,
+  "baseline_ip": "203.0.113.10",
+  "summary": {
+    "demo": {"total": 2, "alive": 2, "median_ms": 800}
+  },
+  "servers": [
+    {
+      "id": "demo:http-auth",
+      "source": "demo",
+      "key": "http-auth",
+      "label": "Пример · http с логином",
+      "scheme": "http",
+      "host": "198.51.100.5",
+      "port": 8080,
+      "needs_auth": true,
+      "exit_ip": "198.51.100.5",
+      "ping_ms": 610,
+      "status": "ok",
+      "error": "",
+      "checked_at": "2026-12-07T00:00:00Z",
+      "verified_by": "curl"
+    },
+    {
+      "id": "demo:https-plain",
+      "source": "demo",
+      "key": "https-plain",
+      "label": "Пример · https без логина",
+      "scheme": "https",
+      "host": "198.51.100.9",
+      "port": 45678,
+      "needs_auth": false,
+      "exit_ip": "198.51.100.77",
+      "ping_ms": 990,
+      "status": "ok",
+      "error": "",
+      "checked_at": "2026-12-07T00:00:00Z",
+      "verified_by": "curl"
+    }
+  ]
+}

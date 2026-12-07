@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+servers-direct.json
+servers-fixed.json
+servers-tmp*.json
