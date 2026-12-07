@@ -20,6 +20,9 @@ CURL_FALLBACK = r"C:/Windows/System32/curl.exe"
 NODE_TIMEOUT = 15.0
 BASELINE_TIMEOUT = 10.0
 
+SOURCE_CONCURRENCY = {"censor": 1}
+SOURCE_PAUSE_SEC = {"censor": 1.5}
+
 
 def _iso_now():
     return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -45,7 +48,8 @@ def _curl_path():
 
 
 def _curl(cmd, config):
-    return subprocess.run(cmd, input=config, capture_output=True, text=True)
+    flags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+    return subprocess.run(cmd, input=config, capture_output=True, text=True, creationflags=flags)
 
 
 def probe_node(session, deadline):
@@ -174,6 +178,23 @@ def check_item(item, baseline_ip):
     return record
 
 
+def _check_serial(item, baseline_ip, pause):
+    result = check_item(item, baseline_ip)
+    if pause > 0:
+        time.sleep(pause)
+    return result
+
+
+def _run_source(source, source_items, baseline_ip, concurrency, pause):
+    results = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, concurrency)) as pool:
+        futures = [pool.submit(_check_serial, item, baseline_ip, pause)
+                   for item in source_items]
+        for future in concurrent.futures.as_completed(futures):
+            results.append(future.result())
+    return results
+
+
 def build_summary(servers):
     summary = {}
     for rec in servers:
@@ -208,9 +229,18 @@ def main(argv=None):
     parser.add_argument("--config", default=base + "/settings.json")
     parser.add_argument("--out", default=None)
     parser.add_argument("--workers", type=int, default=8)
+    parser.add_argument("--source-workers", action="append", default=[],
+                        metavar="SOURCE=K", help="перекрыть параллельность источника")
     parser.add_argument("--per-source", type=int, default=8,
                         help="узлов на источник, 0 = все")
     args = parser.parse_args(argv)
+
+    source_concurrency = dict(SOURCE_CONCURRENCY)
+    for spec in args.source_workers:
+        name, sep, value = spec.partition("=")
+        if not sep or not name or not value.isdigit():
+            parser.error(f"--source-workers: ожидается SOURCE=K, получено {spec!r}")
+        source_concurrency[name] = int(value)
 
     out_path = args.out or str(
         pathlib.Path(__file__).resolve().parent / "servers.json")
@@ -229,10 +259,18 @@ def main(argv=None):
     print(f"baseline_ip: {baseline_ip or 'не получен (проверка утечки пропущена)'}")
 
     servers = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
-        futures = [pool.submit(check_item, item, baseline_ip) for item in items]
-        for future in concurrent.futures.as_completed(futures):
-            servers.append(future.result())
+    groups = {}
+    for item in items:
+        groups.setdefault(item[0], []).append(item)
+    if groups:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, len(groups))) as pool:
+            futures = [
+                pool.submit(_run_source, source, source_items, baseline_ip,
+                            source_concurrency.get(source, args.workers),
+                            SOURCE_PAUSE_SEC.get(source, 0))
+                for source, source_items in groups.items()]
+            for future in concurrent.futures.as_completed(futures):
+                servers.extend(future.result())
     servers.sort(key=lambda r: (r["source"], r["id"]))
 
     summary = build_summary(servers)
