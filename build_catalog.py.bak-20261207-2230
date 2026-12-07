@@ -1,0 +1,257 @@
+#!/usr/bin/env python3
+"""Сборка единого каталога VPN-серверов из провайдеров NuVpnPogodiPC."""
+
+import argparse
+import concurrent.futures
+import datetime
+import json
+import pathlib
+import shutil
+import statistics
+import subprocess
+import sys
+import time
+
+sys.path.insert(0, r"D:/Programs/NuVpnPogodiPC/build")
+import providers  # noqa: E402
+
+PROBE_URL = "https://api.ipify.org"
+CURL_FALLBACK = r"C:/Windows/System32/curl.exe"
+NODE_TIMEOUT = 15.0
+BASELINE_TIMEOUT = 10.0
+
+
+def _iso_now():
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _read_text(path, default=""):
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            return fh.read()
+    except OSError:
+        return default
+
+
+def _remaining(deadline):
+    left = deadline - time.monotonic()
+    if left <= 0:
+        raise TimeoutError("общий таймаут узла истёк")
+    return left
+
+
+def _curl_path():
+    return shutil.which("curl") or CURL_FALLBACK
+
+
+def _curl(cmd, config):
+    return subprocess.run(cmd, input=config, capture_output=True, text=True)
+
+
+def probe_node(session, deadline):
+    """Возвращает exit_ip. Бросает исключение при любом сбое."""
+    host = str(session["host"])
+    port = int(session["port"])
+    scheme = "https" if str(session.get("scheme") or "http").lower() == "https" else "http"
+    user = session.get("username") or ""
+    password = session.get("password") or ""
+    timeout = int(max(1, min(15, _remaining(deadline))))
+
+    proxy = f"{scheme}://{host}:{port}"
+    if user or password:
+        proxy = f"{scheme}://{user}:{password}@{host}:{port}"
+    config = f'proxy = "{proxy}"\nsilent\nmax-time = {timeout}\n'
+    cmd = [_curl_path(), "-s", "-K", "-", "--max-time", str(timeout), PROBE_URL]
+
+    started = time.monotonic()
+    proc = _curl(cmd, config)
+    elapsed = int(round((time.monotonic() - started) * 1000))
+
+    body = (proc.stdout or "").strip()
+    if not _looks_like_ip(body):
+        reason = (proc.stderr or "").strip() or f"код возврата {proc.returncode}"
+        raise RuntimeError("curl: " + sanitize(reason, [user, password])[:200])
+    return body, elapsed
+
+
+def _looks_like_ip(text):
+    parts = text.split(".")
+    if len(parts) != 4:
+        return False
+    return all(p.isdigit() and 0 <= int(p) <= 255 for p in parts)
+
+
+def direct_ip():
+    """Прямой (без прокси) GET https://api.ipify.org. None при сбое."""
+    timeout = int(BASELINE_TIMEOUT)
+    config = f'url = "{PROBE_URL}"\nmax-time = {timeout}\n'
+    cmd = [_curl_path(), "-s", "-K", "-"]
+    try:
+        proc = _curl(cmd, config)
+    except OSError:
+        return None
+    ip = (proc.stdout or "").strip()
+    return ip if _looks_like_ip(ip) else None
+
+
+def sanitize(text, creds):
+    text = str(text)[:300]
+    for secret in creds:
+        if secret:
+            text = text.replace(secret, "***")
+    return text
+
+
+def collect_servers(registry, per_source):
+    """[(source, provider, title, key)] — по одному на узел."""
+    items = []
+    for name, provider in registry.items():
+        if not getattr(provider, "enabled", True):
+            continue
+        try:
+            nodes = list(provider.servers())
+        except Exception as exc:
+            print(f"[warn] {name}: servers() failed: {type(exc).__name__}: {exc}")
+            continue
+        if per_source > 0:
+            nodes = nodes[:per_source]
+        for key, title in nodes:
+            items.append((str(name), provider, str(title), str(key)))
+    return items
+
+
+def _make_label(title, key):
+    if not title or title == key:
+        return key
+    if key in title:
+        return title
+    return f"{title} · {key}"
+
+
+def check_item(item, baseline_ip):
+    source, provider, title, key = item
+    creds = []
+    record = {
+        "id": f"{source}:{key}",
+        "source": source,
+        "key": key,
+        "label": _make_label(title, key),
+        "scheme": "http",
+        "host": "",
+        "port": 0,
+        "needs_auth": False,
+        "exit_ip": "",
+        "ping_ms": None,
+        "status": "fail",
+        "error": "",
+        "verified_by": "curl",
+        "checked_at": _iso_now(),
+    }
+    deadline = time.monotonic() + NODE_TIMEOUT
+    try:
+        session = provider.get(key)
+        if not isinstance(session, dict) or not session.get("host"):
+            raise RuntimeError("провайдер не вернул сессию")
+        user = session.get("username") or ""
+        password = session.get("password") or ""
+        creds = [user, password]
+        record.update({
+            "scheme": str(session.get("scheme") or "http").lower(),
+            "host": str(session["host"]),
+            "port": int(session["port"]),
+            "needs_auth": bool(user or password),
+        })
+        exit_ip, ping_ms = probe_node(session, deadline)
+        record["exit_ip"] = exit_ip
+        record["ping_ms"] = ping_ms
+        if baseline_ip and exit_ip == baseline_ip:
+            record["status"] = "leak"
+            record["error"] = "выходной IP совпадает с прямым"
+        else:
+            record["status"] = "ok"
+    except Exception as exc:
+        record["error"] = sanitize(f"{type(exc).__name__}: {exc}", creds)
+    return record
+
+
+def build_summary(servers):
+    summary = {}
+    for rec in servers:
+        entry = summary.setdefault(
+            rec["source"], {"total": 0, "alive": 0, "median_ms": None, "_pings": []})
+        entry["total"] += 1
+        if rec["status"] == "ok":
+            entry["alive"] += 1
+            entry["_pings"].append(rec["ping_ms"])
+    for entry in summary.values():
+        pings = entry.pop("_pings")
+        entry["median_ms"] = int(round(statistics.median(pings))) if pings else None
+    return summary
+
+
+def print_report(servers, summary):
+    print(f"{'источник':<10} | {'узел':<28} | {'статус':<6} | {'мс':>6} | exit_ip")
+    print("-" * 78)
+    for rec in servers:
+        ping = "-" if rec["ping_ms"] is None else str(rec["ping_ms"])
+        print(f"{rec['source']:<10} | {rec['key']:<28.28} | "
+              f"{rec['status']:<6} | {ping:>6} | {rec['exit_ip']}")
+    print()
+    for source, entry in summary.items():
+        median = "-" if entry["median_ms"] is None else entry["median_ms"]
+        print(f"{source}: total={entry['total']} alive={entry['alive']} median={median}")
+
+
+def main(argv=None):
+    base = r"D:/Programs/NuVpnPogodiPC/dist/config"
+    parser = argparse.ArgumentParser(description="Сборка каталога VPN-серверов")
+    parser.add_argument("--config", default=base + "/settings.json")
+    parser.add_argument("--out", default=None)
+    parser.add_argument("--workers", type=int, default=8)
+    parser.add_argument("--per-source", type=int, default=8,
+                        help="узлов на источник, 0 = все")
+    args = parser.parse_args(argv)
+
+    out_path = args.out or str(
+        pathlib.Path(__file__).resolve().parent / "servers.json")
+    install_id = _read_text(base + "/install_id.txt").strip()
+    try:
+        settings = json.loads(_read_text(args.config, "{}"))
+    except json.JSONDecodeError as exc:
+        print(f"ошибка чтения {args.config}: {exc}")
+        return 1
+
+    registry, _settings = providers.build_registry(settings, install_id, print)
+    items = collect_servers(registry, args.per_source)
+    print(f"узлов к проверке: {len(items)}")
+
+    baseline_ip = direct_ip()
+    print(f"baseline_ip: {baseline_ip or 'не получен (проверка утечки пропущена)'}")
+
+    servers = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+        futures = [pool.submit(check_item, item, baseline_ip) for item in items]
+        for future in concurrent.futures.as_completed(futures):
+            servers.append(future.result())
+    servers.sort(key=lambda r: (r["source"], r["id"]))
+
+    summary = build_summary(servers)
+    payload = {
+        "version": 1,
+        "built_at": _iso_now(),
+        "ttl_seconds": 1800,
+        "baseline_ip": baseline_ip or "",
+        "summary": summary,
+        "servers": servers,
+    }
+    with open(out_path, "w", encoding="utf-8") as fh:
+        json.dump(payload, fh, ensure_ascii=False, indent=2)
+
+    print_report(servers, summary)
+    print("ready")
+    print(out_path)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
