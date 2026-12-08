@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "built_at": "2026-12-08T08:08:41Z",
+  "built_at": "2026-12-08T09:08:36Z",
   "ttl_seconds": 1800,
   "baseline_ip": "80.234.77.96",
   "summary": {
@@ -11,18 +11,18 @@
     },
     "bunny": {
       "total": 32,
-      "alive": 21,
-      "median_ms": 776
+      "alive": 20,
+      "median_ms": 500
     },
     "censor": {
       "total": 4,
       "alive": 3,
-      "median_ms": 1085
+      "median_ms": 902
     },
     "dp": {
       "total": 1,
       "alive": 1,
-      "median_ms": 1401
+      "median_ms": 825
     },
     "rusvpn": {
       "total": 1,
@@ -30,9 +30,9 @@
       "median_ms": null
     },
     "unified": {
-      "total": 108,
+      "total": 99,
       "alive": 74,
-      "median_ms": 944
+      "median_ms": 888
     }
   },
   "servers": [
@@ -50,7 +50,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt",
@@ -66,7 +66,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_10",
@@ -78,11 +78,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "138.124.50.2",
-      "ping_ms": 1774,
+      "ping_ms": 493,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_11",
@@ -94,11 +94,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "109.172.94.235",
-      "ping_ms": 1421,
+      "ping_ms": 477,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_13",
@@ -110,11 +110,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.196",
-      "ping_ms": 1672,
+      "ping_ms": 463,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_14",
@@ -126,11 +126,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.190",
-      "ping_ms": 513,
+      "ping_ms": 532,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_15",
@@ -142,11 +142,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.199",
-      "ping_ms": 503,
+      "ping_ms": 462,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_16",
@@ -158,11 +158,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "89.169.53.77",
-      "ping_ms": 539,
+      "ping_ms": 519,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_17",
@@ -174,11 +174,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "138.124.50.10",
-      "ping_ms": 525,
+      "ping_ms": 526,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_18",
@@ -189,12 +189,12 @@
       "host": "79.137.207.196",
       "port": 6443,
       "needs_auth": true,
-      "exit_ip": "79.137.207.196",
-      "ping_ms": 5593,
-      "status": "ok",
-      "error": "",
+      "exit_ip": "",
+      "ping_ms": null,
+      "status": "fail",
+      "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_19",
@@ -206,11 +206,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.226",
-      "ping_ms": 748,
+      "ping_ms": 529,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_20",
@@ -222,11 +222,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "85.192.24.51",
-      "ping_ms": 1013,
+      "ping_ms": 458,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_21",
@@ -237,12 +237,12 @@
       "host": "79.137.207.219",
       "port": 6443,
       "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 28",
+      "exit_ip": "79.137.207.219",
+      "ping_ms": 595,
+      "status": "ok",
+      "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_22",
@@ -254,11 +254,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.232",
-      "ping_ms": 720,
+      "ping_ms": 548,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_23",
@@ -269,12 +269,12 @@
       "host": "79.137.207.123",
       "port": 6443,
       "needs_auth": true,
-      "exit_ip": "79.137.207.123",
-      "ping_ms": 776,
-      "status": "ok",
-      "error": "",
+      "exit_ip": "",
+      "ping_ms": null,
+      "status": "fail",
+      "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_24",
@@ -286,11 +286,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "85.192.24.15",
-      "ping_ms": 913,
+      "ping_ms": 465,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_25",
@@ -302,11 +302,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.220",
-      "ping_ms": 767,
+      "ping_ms": 454,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "bunny:frankfurt_backup_26",
@@ -318,11 +318,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "91.108.242.182",
-      "ping_ms": 552,
+      "ping_ms": 470,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "bunny:frankfurt_backup_27",
@@ -334,11 +334,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "91.108.242.183",
-      "ping_ms": 534,
+      "ping_ms": 456,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "bunny:frankfurt_backup_28",
@@ -350,11 +350,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "91.108.242.177",
-      "ping_ms": 625,
+      "ping_ms": 1017,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "bunny:frankfurt_backup_5",
@@ -366,11 +366,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "85.192.24.14",
-      "ping_ms": 1402,
+      "ping_ms": 508,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_7",
@@ -386,7 +386,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_8",
@@ -398,11 +398,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.194",
-      "ping_ms": 1947,
+      "ping_ms": 488,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:frankfurt_backup_9",
@@ -414,11 +414,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "109.172.94.234",
-      "ping_ms": 1754,
+      "ping_ms": 512,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:netherlands_backup_10",
@@ -434,7 +434,7 @@
       "status": "fail",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "bunny:netherlands_backup_8",
@@ -450,7 +450,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "bunny:netherlands_backup_9",
@@ -462,11 +462,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "176.124.203.31",
-      "ping_ms": 1443,
+      "ping_ms": 4773,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "bunny:netherlands_free",
@@ -482,7 +482,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "bunny:vienna_free",
@@ -498,7 +498,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "bunny:vienna_free_2",
@@ -514,7 +514,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "bunny:vienna_free_3",
@@ -530,7 +530,7 @@
       "status": "fail",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "bunny:vienna_free_5",
@@ -546,7 +546,7 @@
       "status": "fail",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "bunny:vienna_free_6",
@@ -562,7 +562,7 @@
       "status": "fail",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "censor:ct-relay-ru-09",
@@ -574,11 +574,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 883,
+      "ping_ms": 855,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:30Z"
+      "checked_at": "2026-12-08T09:08:29Z"
     },
     {
       "id": "censor:ct-relay-ru-12",
@@ -594,7 +594,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 56",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:19Z"
+      "checked_at": "2026-12-08T09:08:18Z"
     },
     {
       "id": "censor:ct-relay-ru-13",
@@ -606,11 +606,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 1085,
+      "ping_ms": 902,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
+      "checked_at": "2026-12-08T09:08:15Z"
     },
     {
       "id": "censor:ct-relay-ru-14",
@@ -622,11 +622,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 2352,
+      "ping_ms": 972,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "dp:auto",
@@ -634,15 +634,15 @@
       "key": "auto",
       "label": "Авто-пул · auto",
       "scheme": "http",
-      "host": "138.59.204.164",
-      "port": 9673,
+      "host": "23.236.148.3",
+      "port": 9087,
       "needs_auth": true,
-      "exit_ip": "138.59.204.164",
-      "ping_ms": 1401,
+      "exit_ip": "23.236.148.3",
+      "ping_ms": 825,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "rusvpn:de-frankfurt",
@@ -658,7 +658,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_10",
@@ -670,11 +670,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "138.124.50.2",
-      "ping_ms": 572,
+      "ping_ms": 458,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:21Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_11",
@@ -686,11 +686,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "109.172.94.235",
-      "ping_ms": 664,
+      "ping_ms": 757,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:20Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_13",
@@ -702,11 +702,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.196",
-      "ping_ms": 1831,
+      "ping_ms": 471,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:21Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_14",
@@ -718,11 +718,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.190",
-      "ping_ms": 779,
+      "ping_ms": 527,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_15",
@@ -734,11 +734,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.199",
-      "ping_ms": 540,
+      "ping_ms": 491,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_16",
@@ -750,11 +750,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "89.169.53.77",
-      "ping_ms": 1770,
+      "ping_ms": 510,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_17",
@@ -766,11 +766,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "138.124.50.10",
-      "ping_ms": 514,
+      "ping_ms": 533,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_18",
@@ -781,12 +781,12 @@
       "host": "79.137.207.196",
       "port": 6443,
       "needs_auth": true,
-      "exit_ip": "79.137.207.196",
-      "ping_ms": 7205,
-      "status": "ok",
-      "error": "",
+      "exit_ip": "",
+      "ping_ms": null,
+      "status": "fail",
+      "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:33Z"
+      "checked_at": "2026-12-08T09:08:21Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_19",
@@ -798,11 +798,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.226",
-      "ping_ms": 1710,
+      "ping_ms": 544,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_20",
@@ -814,11 +814,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "85.192.24.51",
-      "ping_ms": 1067,
+      "ping_ms": 442,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:18Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_22",
@@ -830,11 +830,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.232",
-      "ping_ms": 1765,
+      "ping_ms": 441,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_23",
@@ -845,12 +845,12 @@
       "host": "79.137.207.123",
       "port": 6443,
       "needs_auth": true,
-      "exit_ip": "79.137.207.123",
-      "ping_ms": 491,
-      "status": "ok",
-      "error": "",
+      "exit_ip": "",
+      "ping_ms": null,
+      "status": "fail",
+      "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:33Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_24",
@@ -862,11 +862,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "85.192.24.15",
-      "ping_ms": 908,
+      "ping_ms": 793,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:15Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_25",
@@ -878,11 +878,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.220",
-      "ping_ms": 803,
+      "ping_ms": 469,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_26",
@@ -894,11 +894,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "91.108.242.182",
-      "ping_ms": 664,
+      "ping_ms": 544,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_27",
@@ -910,11 +910,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "91.108.242.183",
-      "ping_ms": 818,
+      "ping_ms": 546,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_28",
@@ -926,11 +926,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "91.108.242.177",
-      "ping_ms": 1615,
+      "ping_ms": 475,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_5",
@@ -942,11 +942,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "85.192.24.14",
-      "ping_ms": 1420,
+      "ping_ms": 441,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:20Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_8",
@@ -958,11 +958,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "92.243.75.194",
-      "ping_ms": 767,
+      "ping_ms": 445,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:21Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_9",
@@ -974,11 +974,27 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "109.172.94.234",
-      "ping_ms": 600,
+      "ping_ms": 462,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:21Z"
+    },
+    {
+      "id": "unified:bunny:netherlands_backup_9",
+      "source": "unified",
+      "key": "bunny:netherlands_backup_9",
+      "label": "Нидерланды · netherlands_backup_9 · bunny:netherlands_backup_9",
+      "scheme": "http",
+      "host": "176.124.203.31",
+      "port": 6443,
+      "needs_auth": true,
+      "exit_ip": "",
+      "ping_ms": null,
+      "status": "fail",
+      "error": "RuntimeError: curl: код возврата 28",
+      "verified_by": "curl",
+      "checked_at": "2026-12-08T09:08:21Z"
     },
     {
       "id": "unified:censor:ct-relay-ru-09",
@@ -990,27 +1006,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 890,
+      "ping_ms": 886,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:31Z"
-    },
-    {
-      "id": "unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:20Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "unified:censor:ct-relay-ru-13",
@@ -1022,11 +1022,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 1022,
+      "ping_ms": 884,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:19Z"
     },
     {
       "id": "unified:censor:ct-relay-ru-14",
@@ -1038,11 +1038,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 965,
+      "ping_ms": 913,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:31Z"
+      "checked_at": "2026-12-08T09:08:21Z"
     },
     {
       "id": "unified:dp:auto",
@@ -1050,15 +1050,15 @@
       "key": "dp:auto",
       "label": "Авто-пул · auto · dp:auto",
       "scheme": "http",
-      "host": "138.59.204.164",
-      "port": 9673,
+      "host": "23.236.148.3",
+      "port": 9087,
       "needs_auth": true,
-      "exit_ip": "138.59.204.164",
-      "ping_ms": 1020,
+      "exit_ip": "23.236.148.3",
+      "ping_ms": 1104,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:17Z"
+      "checked_at": "2026-12-08T09:08:20Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_10",
@@ -1074,7 +1074,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_11",
@@ -1090,7 +1090,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_13",
@@ -1106,7 +1106,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:21Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_14",
@@ -1122,7 +1122,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_15",
@@ -1138,7 +1138,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_16",
@@ -1154,7 +1154,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:21Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_17",
@@ -1170,7 +1170,23 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
+    },
+    {
+      "id": "unified:unified:bunny:frankfurt_backup_18",
+      "source": "unified",
+      "key": "unified:bunny:frankfurt_backup_18",
+      "label": "frankfurt_backup_18 · bunny:frankfurt_backup_18 · unified:bunny:frankfurt_backup_18",
+      "scheme": "http",
+      "host": "79.137.207.196",
+      "port": 6443,
+      "needs_auth": false,
+      "exit_ip": "",
+      "ping_ms": null,
+      "status": "fail",
+      "error": "RuntimeError: curl: код возврата 28",
+      "verified_by": "curl",
+      "checked_at": "2026-12-08T09:08:22Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_19",
@@ -1186,7 +1202,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:21Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_20",
@@ -1202,7 +1218,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:19Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_22",
@@ -1218,7 +1234,23 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:21Z"
+    },
+    {
+      "id": "unified:unified:bunny:frankfurt_backup_23",
+      "source": "unified",
+      "key": "unified:bunny:frankfurt_backup_23",
+      "label": "Франкфурт · frankfurt_backup_23 · bunny:frankfurt_backup_23 · unified:bunny:frankfurt_backup_23",
+      "scheme": "http",
+      "host": "79.137.207.123",
+      "port": 6443,
+      "needs_auth": false,
+      "exit_ip": "",
+      "ping_ms": null,
+      "status": "fail",
+      "error": "RuntimeError: curl: код возврата 28",
+      "verified_by": "curl",
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_24",
@@ -1234,7 +1266,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_25",
@@ -1250,7 +1282,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_26",
@@ -1266,7 +1298,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_27",
@@ -1282,7 +1314,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_28",
@@ -1298,7 +1330,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:21Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_5",
@@ -1314,7 +1346,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:12Z"
+      "checked_at": "2026-12-08T09:08:20Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_8",
@@ -1330,7 +1362,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:14Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_9",
@@ -1346,7 +1378,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:unified:censor:ct-relay-ru-09",
@@ -1358,27 +1390,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 952,
+      "ping_ms": 874,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:17Z"
-    },
-    {
-      "id": "unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:19Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "unified:unified:censor:ct-relay-ru-13",
@@ -1390,11 +1406,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 893,
+      "ping_ms": 877,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:18Z"
+      "checked_at": "2026-12-08T09:08:19Z"
     },
     {
       "id": "unified:unified:censor:ct-relay-ru-14",
@@ -1406,11 +1422,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 994,
+      "ping_ms": 954,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:17Z"
+      "checked_at": "2026-12-08T09:08:17Z"
     },
     {
       "id": "unified:unified:dp:auto",
@@ -1418,15 +1434,15 @@
       "key": "unified:dp:auto",
       "label": "Авто-пул · auto · dp:auto · unified:dp:auto",
       "scheme": "http",
-      "host": "138.219.123.24",
-      "port": 9655,
+      "host": "138.59.204.164",
+      "port": 9673,
       "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:19Z"
     },
     {
       "id": "unified:unified:unified:censor:ct-relay-ru-09",
@@ -1438,27 +1454,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 842,
+      "ping_ms": 889,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:21Z"
-    },
-    {
-      "id": "unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:21Z"
+      "checked_at": "2026-12-08T09:08:16Z"
     },
     {
       "id": "unified:unified:unified:censor:ct-relay-ru-13",
@@ -1470,11 +1470,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 897,
+      "ping_ms": 883,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:18Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "unified:unified:unified:censor:ct-relay-ru-14",
@@ -1486,11 +1486,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 946,
+      "ping_ms": 911,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:18Z"
+      "checked_at": "2026-12-08T09:08:18Z"
     },
     {
       "id": "unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -1502,27 +1502,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 1236,
+      "ping_ms": 966,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:23Z"
+      "checked_at": "2026-12-08T09:08:13Z"
     },
     {
       "id": "unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -1534,11 +1518,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 959,
+      "ping_ms": 1331,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -1550,11 +1534,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 924,
+      "ping_ms": 931,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:19Z"
+      "checked_at": "2026-12-08T09:08:16Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -1566,27 +1550,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 846,
+      "ping_ms": 1162,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:31Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:20Z"
+      "checked_at": "2026-12-08T09:08:20Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -1598,11 +1566,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 1038,
+      "ping_ms": 910,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:17Z"
+      "checked_at": "2026-12-08T09:08:17Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -1614,11 +1582,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 924,
+      "ping_ms": 954,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:20Z"
+      "checked_at": "2026-12-08T09:08:15Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -1630,27 +1598,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 1128,
+      "ping_ms": 914,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "157.173.3.186",
-      "ping_ms": 975,
-      "status": "ok",
-      "error": "",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:19Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -1662,11 +1614,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 916,
+      "ping_ms": 864,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:18Z"
+      "checked_at": "2026-12-08T09:08:19Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -1678,11 +1630,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 953,
+      "ping_ms": 973,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:30Z"
+      "checked_at": "2026-12-08T09:08:15Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -1694,11 +1646,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 984,
+      "ping_ms": 852,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:19Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
@@ -1714,7 +1666,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 56",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:29Z"
+      "checked_at": "2026-12-08T09:08:18Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -1726,11 +1678,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 1023,
+      "ping_ms": 876,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:17Z"
+      "checked_at": "2026-12-08T09:08:15Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -1742,11 +1694,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 956,
+      "ping_ms": 981,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:19Z"
+      "checked_at": "2026-12-08T09:08:17Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -1758,27 +1710,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 1021,
+      "ping_ms": 850,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:17Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:29Z"
+      "checked_at": "2026-12-08T09:08:18Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -1790,11 +1726,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 934,
+      "ping_ms": 850,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:32Z"
+      "checked_at": "2026-12-08T09:08:19Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -1806,11 +1742,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 922,
+      "ping_ms": 942,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:22Z"
+      "checked_at": "2026-12-08T09:08:17Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -1822,27 +1758,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 910,
+      "ping_ms": 861,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:32Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:29Z"
+      "checked_at": "2026-12-08T09:08:19Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -1854,11 +1774,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 926,
+      "ping_ms": 906,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:17Z"
+      "checked_at": "2026-12-08T09:08:16Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -1870,11 +1790,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 969,
+      "ping_ms": 928,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:17Z"
+      "checked_at": "2026-12-08T09:08:15Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -1886,27 +1806,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 926,
+      "ping_ms": 897,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:18Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:30Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -1918,11 +1822,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 906,
+      "ping_ms": 879,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:19Z"
+      "checked_at": "2026-12-08T09:08:15Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -1934,11 +1838,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 937,
+      "ping_ms": 956,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:22Z"
+      "checked_at": "2026-12-08T09:08:17Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -1950,27 +1854,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 1004,
+      "ping_ms": 862,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:18Z"
+      "checked_at": "2026-12-08T09:08:16Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -1982,11 +1870,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 970,
+      "ping_ms": 1311,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -1998,11 +1886,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 954,
+      "ping_ms": 941,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:18Z"
+      "checked_at": "2026-12-08T09:08:16Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2014,27 +1902,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 1233,
+      "ping_ms": 852,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:29Z"
+      "checked_at": "2026-12-08T09:08:18Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2046,11 +1918,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 1371,
+      "ping_ms": 1121,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:15Z"
+      "checked_at": "2026-12-08T09:08:18Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2062,11 +1934,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 925,
+      "ping_ms": 951,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:20Z"
+      "checked_at": "2026-12-08T09:08:17Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2078,27 +1950,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 918,
+      "ping_ms": 1165,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:32Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "157.173.3.186",
-      "ping_ms": 977,
-      "status": "ok",
-      "error": "",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:19Z"
+      "checked_at": "2026-12-08T09:08:20Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2110,11 +1966,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 886,
+      "ping_ms": 1122,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
+      "checked_at": "2026-12-08T09:08:20Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2126,11 +1982,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 937,
+      "ping_ms": 909,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:31Z"
+      "checked_at": "2026-12-08T09:08:15Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2142,11 +1998,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 1029,
+      "ping_ms": 858,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
+      "checked_at": "2026-12-08T09:08:15Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
@@ -2157,12 +2013,12 @@
       "host": "82.147.75.95",
       "port": 45678,
       "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
+      "exit_ip": "157.173.3.186",
+      "ping_ms": 940,
+      "status": "ok",
+      "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:18Z"
+      "checked_at": "2026-12-08T09:08:18Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2174,11 +2030,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 906,
+      "ping_ms": 897,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2190,11 +2046,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 943,
+      "ping_ms": 954,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:19Z"
+      "checked_at": "2026-12-08T09:08:16Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2206,27 +2062,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 1169,
+      "ping_ms": 868,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:23Z"
+      "checked_at": "2026-12-08T09:08:19Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2238,11 +2078,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 920,
+      "ping_ms": 895,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:17Z"
+      "checked_at": "2026-12-08T09:08:14Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2254,11 +2094,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 921,
+      "ping_ms": 962,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:20Z"
+      "checked_at": "2026-12-08T09:08:16Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2270,27 +2110,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 952,
+      "ping_ms": 1194,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:17Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:18Z"
+      "checked_at": "2026-12-08T09:08:20Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2302,11 +2126,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 959,
+      "ping_ms": 905,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
+      "checked_at": "2026-12-08T09:08:15Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2318,11 +2142,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 967,
+      "ping_ms": 971,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:18Z"
+      "checked_at": "2026-12-08T09:08:15Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2334,27 +2158,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 978,
+      "ping_ms": 887,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
-      "scheme": "https",
-      "host": "82.147.75.95",
-      "port": 45678,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:20Z"
+      "checked_at": "2026-12-08T09:08:16Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2366,11 +2174,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 917,
+      "ping_ms": 892,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:16Z"
+      "checked_at": "2026-12-08T09:08:17Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2382,11 +2190,59 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 926,
+      "ping_ms": 953,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T08:08:21Z"
+      "checked_at": "2026-12-08T09:08:17Z"
+    },
+    {
+      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
+      "source": "unified",
+      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
+      "label": "CT · ct-relay-ru-09 · censor:ct-relay-ru-09 · unified:censor:ct-relay-ru-09 · unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
+      "scheme": "https",
+      "host": "82.147.75.124",
+      "port": 45678,
+      "needs_auth": false,
+      "exit_ip": "109.61.17.211",
+      "ping_ms": 881,
+      "status": "ok",
+      "error": "",
+      "verified_by": "curl",
+      "checked_at": "2026-12-08T09:08:18Z"
+    },
+    {
+      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
+      "source": "unified",
+      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
+      "label": "CT · ct-relay-ru-13 · censor:ct-relay-ru-13 · unified:censor:ct-relay-ru-13 · unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
+      "scheme": "https",
+      "host": "82.147.75.106",
+      "port": 45678,
+      "needs_auth": false,
+      "exit_ip": "109.61.17.211",
+      "ping_ms": 876,
+      "status": "ok",
+      "error": "",
+      "verified_by": "curl",
+      "checked_at": "2026-12-08T09:08:15Z"
+    },
+    {
+      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
+      "source": "unified",
+      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
+      "label": "CT · ct-relay-ru-14 · censor:ct-relay-ru-14 · unified:censor:ct-relay-ru-14 · unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
+      "scheme": "https",
+      "host": "82.147.75.254",
+      "port": 45678,
+      "needs_auth": false,
+      "exit_ip": "89.124.11.27",
+      "ping_ms": 940,
+      "status": "ok",
+      "error": "",
+      "verified_by": "curl",
+      "checked_at": "2026-12-08T09:08:16Z"
     }
   ]
 }
