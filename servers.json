@@ -1,14 +1,9 @@
 {
   "version": 1,
-  "built_at": "2026-12-08T02:33:04Z",
+  "built_at": "2026-12-08T03:08:35Z",
   "ttl_seconds": 1800,
   "baseline_ip": "80.234.77.96",
   "summary": {
-    "anonvpn": {
-      "total": 61,
-      "alive": 0,
-      "median_ms": null
-    },
     "browsec": {
       "total": 1,
       "alive": 0,
@@ -17,17 +12,17 @@
     "bunny": {
       "total": 32,
       "alive": 4,
-      "median_ms": 530
+      "median_ms": 5796
     },
     "censor": {
       "total": 4,
       "alive": 4,
-      "median_ms": 920
+      "median_ms": 906
     },
     "dp": {
       "total": 1,
       "alive": 1,
-      "median_ms": 797
+      "median_ms": 556
     },
     "rusvpn": {
       "total": 1,
@@ -35,988 +30,12 @@
       "median_ms": null
     },
     "unified": {
-      "total": 61,
-      "alive": 49,
-      "median_ms": 903
+      "total": 58,
+      "alive": 53,
+      "median_ms": 898
     }
   },
   "servers": [
-    {
-      "id": "anonvpn:109.120.128.128:59204",
-      "source": "anonvpn",
-      "key": "109.120.128.128:59204",
-      "label": "GB · 109.120.128.128 · 109.120.128.128:59204",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 109.120.128.128:59204",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:13:42Z"
-    },
-    {
-      "id": "anonvpn:109.120.128.129:44404",
-      "source": "anonvpn",
-      "key": "109.120.128.129:44404",
-      "label": "GB · 109.120.128.129 · 109.120.128.129:44404",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 109.120.128.129:44404",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:14:07Z"
-    },
-    {
-      "id": "anonvpn:138.124.123.116:32604",
-      "source": "anonvpn",
-      "key": "138.124.123.116:32604",
-      "label": "US · 138.124.123.116 · 138.124.123.116:32604",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 138.124.123.116:32604",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:10:50Z"
-    },
-    {
-      "id": "anonvpn:138.124.123.46:27904",
-      "source": "anonvpn",
-      "key": "138.124.123.46:27904",
-      "label": "US · 138.124.123.46 · 138.124.123.46:27904",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 138.124.123.46:27904",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:25:12Z"
-    },
-    {
-      "id": "anonvpn:138.124.60.186:32344",
-      "source": "anonvpn",
-      "key": "138.124.60.186:32344",
-      "label": "US · 138.124.60.186 · 138.124.60.186:32344",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 138.124.60.186:32344",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:24:23Z"
-    },
-    {
-      "id": "anonvpn:138.124.60.219:58484",
-      "source": "anonvpn",
-      "key": "138.124.60.219:58484",
-      "label": "US · 138.124.60.219 · 138.124.60.219:58484",
-      "scheme": "http",
-      "host": "138.124.60.219",
-      "port": 58484,
-      "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
-    },
-    {
-      "id": "anonvpn:138.124.92.58:24234",
-      "source": "anonvpn",
-      "key": "138.124.92.58:24234",
-      "label": "FR · 138.124.92.58 · 138.124.92.58:24234",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 138.124.92.58:24234",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:12:28Z"
-    },
-    {
-      "id": "anonvpn:147.45.37.236:44854",
-      "source": "anonvpn",
-      "key": "147.45.37.236:44854",
-      "label": "FI · 147.45.37.236 · 147.45.37.236:44854",
-      "scheme": "http",
-      "host": "147.45.37.236",
-      "port": 44854,
-      "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
-    },
-    {
-      "id": "anonvpn:147.45.41.102:51984",
-      "source": "anonvpn",
-      "key": "147.45.41.102:51984",
-      "label": "AT · 147.45.41.102 · 147.45.41.102:51984",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 147.45.41.102:51984",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:11:14Z"
-    },
-    {
-      "id": "anonvpn:147.45.41.105:27224",
-      "source": "anonvpn",
-      "key": "147.45.41.105:27224",
-      "label": "AT · 147.45.41.105 · 147.45.41.105:27224",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 147.45.41.105:27224",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:26:30Z"
-    },
-    {
-      "id": "anonvpn:147.45.41.120:33314",
-      "source": "anonvpn",
-      "key": "147.45.41.120:33314",
-      "label": "AT · 147.45.41.120 · 147.45.41.120:33314",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 147.45.41.120:33314",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:23:58Z"
-    },
-    {
-      "id": "anonvpn:178.236.244.197:46054",
-      "source": "anonvpn",
-      "key": "178.236.244.197:46054",
-      "label": "FI · 178.236.244.197 · 178.236.244.197:46054",
-      "scheme": "http",
-      "host": "178.236.244.197",
-      "port": 46054,
-      "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:21Z"
-    },
-    {
-      "id": "anonvpn:185.103.103.6:28254",
-      "source": "anonvpn",
-      "key": "185.103.103.6:28254",
-      "label": "SE · 185.103.103.6 · 185.103.103.6:28254",
-      "scheme": "http",
-      "host": "185.103.103.6",
-      "port": 28254,
-      "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
-    },
-    {
-      "id": "anonvpn:185.104.151.181:52164",
-      "source": "anonvpn",
-      "key": "185.104.151.181:52164",
-      "label": "SE · 185.104.151.181 · 185.104.151.181:52164",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 185.104.151.181:52164",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:12:53Z"
-    },
-    {
-      "id": "anonvpn:185.173.144.234:43604",
-      "source": "anonvpn",
-      "key": "185.173.144.234:43604",
-      "label": "US · 185.173.144.234 · 185.173.144.234:43604",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 185.173.144.234:43604",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:10:25Z"
-    },
-    {
-      "id": "anonvpn:185.173.144.237:42204",
-      "source": "anonvpn",
-      "key": "185.173.144.237:42204",
-      "label": "US · 185.173.144.237 · 185.173.144.237:42204",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 185.173.144.237:42204",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:16:11Z"
-    },
-    {
-      "id": "anonvpn:193.106.220.202:35574",
-      "source": "anonvpn",
-      "key": "193.106.220.202:35574",
-      "label": "AT · 193.106.220.202 · 193.106.220.202:35574",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 193.106.220.202:35574",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:18:13Z"
-    },
-    {
-      "id": "anonvpn:193.106.220.59:53184",
-      "source": "anonvpn",
-      "key": "193.106.220.59:53184",
-      "label": "AT · 193.106.220.59 · 193.106.220.59:53184",
-      "scheme": "http",
-      "host": "193.106.220.59",
-      "port": 53184,
-      "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
-    },
-    {
-      "id": "anonvpn:2.56.125.164:48714",
-      "source": "anonvpn",
-      "key": "2.56.125.164:48714",
-      "label": "PL · 2.56.125.164 · 2.56.125.164:48714",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 2.56.125.164:48714",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:22:20Z"
-    },
-    {
-      "id": "anonvpn:2.56.126.153:43204",
-      "source": "anonvpn",
-      "key": "2.56.126.153:43204",
-      "label": "PL · 2.56.126.153 · 2.56.126.153:43204",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 2.56.126.153:43204",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:22:44Z"
-    },
-    {
-      "id": "anonvpn:45.130.254.186:55294",
-      "source": "anonvpn",
-      "key": "45.130.254.186:55294",
-      "label": "NL · 45.130.254.186 · 45.130.254.186:55294",
-      "scheme": "http",
-      "host": "45.130.254.186",
-      "port": 55294,
-      "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
-    },
-    {
-      "id": "anonvpn:45.15.144.199:43544",
-      "source": "anonvpn",
-      "key": "45.15.144.199:43544",
-      "label": "SE · 45.15.144.199 · 45.15.144.199:43544",
-      "scheme": "http",
-      "host": "45.15.144.199",
-      "port": 43544,
-      "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
-    },
-    {
-      "id": "anonvpn:45.15.163.110:29714",
-      "source": "anonvpn",
-      "key": "45.15.163.110:29714",
-      "label": "FI · 45.15.163.110 · 45.15.163.110:29714",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 45.15.163.110:29714",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:19:52Z"
-    },
-    {
-      "id": "anonvpn:45.15.163.111:36424",
-      "source": "anonvpn",
-      "key": "45.15.163.111:36424",
-      "label": "FI · 45.15.163.111 · 45.15.163.111:36424",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 45.15.163.111:36424",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:17:49Z"
-    },
-    {
-      "id": "anonvpn:45.15.163.87:44304",
-      "source": "anonvpn",
-      "key": "45.15.163.87:44304",
-      "label": "FI · 45.15.163.87 · 45.15.163.87:44304",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 45.15.163.87:44304",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:23:34Z"
-    },
-    {
-      "id": "anonvpn:45.15.171.190:42444",
-      "source": "anonvpn",
-      "key": "45.15.171.190:42444",
-      "label": "NL · 45.15.171.190 · 45.15.171.190:42444",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 45.15.171.190:42444",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:27:43Z"
-    },
-    {
-      "id": "anonvpn:45.158.185.46:58084",
-      "source": "anonvpn",
-      "key": "45.158.185.46:58084",
-      "label": "PL · 45.158.185.46 · 45.158.185.46:58084",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 45.158.185.46:58084",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:27:19Z"
-    },
-    {
-      "id": "anonvpn:45.159.144.4:31964",
-      "source": "anonvpn",
-      "key": "45.159.144.4:31964",
-      "label": "AT · 45.159.144.4 · 45.159.144.4:31964",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 45.159.144.4:31964",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:25:37Z"
-    },
-    {
-      "id": "anonvpn:45.83.87.186:58744",
-      "source": "anonvpn",
-      "key": "45.83.87.186:58744",
-      "label": "GB · 45.83.87.186 · 45.83.87.186:58744",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 45.83.87.186:58744",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:18:38Z"
-    },
-    {
-      "id": "anonvpn:45.83.87.219:39344",
-      "source": "anonvpn",
-      "key": "45.83.87.219:39344",
-      "label": "GB · 45.83.87.219 · 45.83.87.219:39344",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 45.83.87.219:39344",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:14:56Z"
-    },
-    {
-      "id": "anonvpn:46.226.162.227:22384",
-      "source": "anonvpn",
-      "key": "46.226.162.227:22384",
-      "label": "GB · 46.226.162.227 · 46.226.162.227:22384",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 46.226.162.227:22384",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:21:06Z"
-    },
-    {
-      "id": "anonvpn:46.226.162.242:56094",
-      "source": "anonvpn",
-      "key": "46.226.162.242:56094",
-      "label": "GB · 46.226.162.242 · 46.226.162.242:56094",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 46.226.162.242:56094",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:20:41Z"
-    },
-    {
-      "id": "anonvpn:46.226.167.199:57504",
-      "source": "anonvpn",
-      "key": "46.226.167.199:57504",
-      "label": "FR · 46.226.167.199 · 46.226.167.199:57504",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 46.226.167.199:57504",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:19:27Z"
-    },
-    {
-      "id": "anonvpn:5.182.86.175:23734",
-      "source": "anonvpn",
-      "key": "5.182.86.175:23734",
-      "label": "NL · 5.182.86.175 · 5.182.86.175:23734",
-      "scheme": "http",
-      "host": "5.182.86.175",
-      "port": 23734,
-      "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
-    },
-    {
-      "id": "anonvpn:77.221.156.215:55944",
-      "source": "anonvpn",
-      "key": "77.221.156.215:55944",
-      "label": "DE · 77.221.156.215 · 77.221.156.215:55944",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 77.221.156.215:55944",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:28:33Z"
-    },
-    {
-      "id": "anonvpn:77.232.143.181:46354",
-      "source": "anonvpn",
-      "key": "77.232.143.181:46354",
-      "label": "SE · 77.232.143.181 · 77.232.143.181:46354",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 77.232.143.181:46354",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:15:21Z"
-    },
-    {
-      "id": "anonvpn:79.137.199.133:34474",
-      "source": "anonvpn",
-      "key": "79.137.199.133:34474",
-      "label": "NL · 79.137.199.133 · 79.137.199.133:34474",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 79.137.199.133:34474",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:16:35Z"
-    },
-    {
-      "id": "anonvpn:79.137.199.142:24814",
-      "source": "anonvpn",
-      "key": "79.137.199.142:24814",
-      "label": "NL · 79.137.199.142 · 79.137.199.142:24814",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 79.137.199.142:24814",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:11:39Z"
-    },
-    {
-      "id": "anonvpn:79.137.206.42:39084",
-      "source": "anonvpn",
-      "key": "79.137.206.42:39084",
-      "label": "FI · 79.137.206.42 · 79.137.206.42:39084",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 79.137.206.42:39084",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:20:17Z"
-    },
-    {
-      "id": "anonvpn:81.19.137.218:58244",
-      "source": "anonvpn",
-      "key": "81.19.137.218:58244",
-      "label": "FR · 81.19.137.218 · 81.19.137.218:58244",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 81.19.137.218:58244",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:21:55Z"
-    },
-    {
-      "id": "anonvpn:81.19.137.22:52074",
-      "source": "anonvpn",
-      "key": "81.19.137.22:52074",
-      "label": "FR · 81.19.137.22 · 81.19.137.22:52074",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 81.19.137.22:52074",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:47Z"
-    },
-    {
-      "id": "anonvpn:83.141.85.163:57634",
-      "source": "anonvpn",
-      "key": "83.141.85.163:57634",
-      "label": "DE · 83.141.85.163 · 83.141.85.163:57634",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 83.141.85.163:57634",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:09:36Z"
-    },
-    {
-      "id": "anonvpn:83.141.86.225:28644",
-      "source": "anonvpn",
-      "key": "83.141.86.225:28644",
-      "label": "DE · 83.141.86.225 · 83.141.86.225:28644",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 83.141.86.225:28644",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:10:01Z"
-    },
-    {
-      "id": "anonvpn:83.141.90.24:31614",
-      "source": "anonvpn",
-      "key": "83.141.90.24:31614",
-      "label": "FR · 83.141.90.24 · 83.141.90.24:31614",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 83.141.90.24:31614",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:21:30Z"
-    },
-    {
-      "id": "anonvpn:83.141.91.175:42844",
-      "source": "anonvpn",
-      "key": "83.141.91.175:42844",
-      "label": "FR · 83.141.91.175 · 83.141.91.175:42844",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 83.141.91.175:42844",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:24:48Z"
-    },
-    {
-      "id": "anonvpn:85.192.37.36:49804",
-      "source": "anonvpn",
-      "key": "85.192.37.36:49804",
-      "label": "FI · 85.192.37.36 · 85.192.37.36:49804",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 85.192.37.36:49804",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:17:24Z"
-    },
-    {
-      "id": "anonvpn:89.169.33.14:33034",
-      "source": "anonvpn",
-      "key": "89.169.33.14:33034",
-      "label": "SE · 89.169.33.14 · 89.169.33.14:33034",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 89.169.33.14:33034",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:19:03Z"
-    },
-    {
-      "id": "anonvpn:89.169.33.22:26344",
-      "source": "anonvpn",
-      "key": "89.169.33.22:26344",
-      "label": "SE · 89.169.33.22 · 89.169.33.22:26344",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 89.169.33.22:26344",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:12:04Z"
-    },
-    {
-      "id": "anonvpn:89.208.97.74:30874",
-      "source": "anonvpn",
-      "key": "89.208.97.74:30874",
-      "label": "FR · 89.208.97.74 · 89.208.97.74:30874",
-      "scheme": "http",
-      "host": "89.208.97.74",
-      "port": 30874,
-      "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
-    },
-    {
-      "id": "anonvpn:89.22.232.238:51034",
-      "source": "anonvpn",
-      "key": "89.22.232.238:51034",
-      "label": "SE · 89.22.232.238 · 89.22.232.238:51034",
-      "scheme": "http",
-      "host": "89.22.232.238",
-      "port": 51034,
-      "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
-    },
-    {
-      "id": "anonvpn:91.108.241.125:51204",
-      "source": "anonvpn",
-      "key": "91.108.241.125:51204",
-      "label": "FI · 91.108.241.125 · 91.108.241.125:51204",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 91.108.241.125:51204",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:13:17Z"
-    },
-    {
-      "id": "anonvpn:91.192.157.122:33364",
-      "source": "anonvpn",
-      "key": "91.192.157.122:33364",
-      "label": "FI · 91.192.157.122 · 91.192.157.122:33364",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 91.192.157.122:33364",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:15:46Z"
-    },
-    {
-      "id": "anonvpn:91.196.161.44:51514",
-      "source": "anonvpn",
-      "key": "91.196.161.44:51514",
-      "label": "PL · 91.196.161.44 · 91.196.161.44:51514",
-      "scheme": "http",
-      "host": "91.196.161.44",
-      "port": 51514,
-      "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
-    },
-    {
-      "id": "anonvpn:91.196.162.38:40434",
-      "source": "anonvpn",
-      "key": "91.196.162.38:40434",
-      "label": "PL · 91.196.162.38 · 91.196.162.38:40434",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 91.196.162.38:40434",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:23:09Z"
-    },
-    {
-      "id": "anonvpn:92.243.74.143:29494",
-      "source": "anonvpn",
-      "key": "92.243.74.143:29494",
-      "label": "DE · 92.243.74.143 · 92.243.74.143:29494",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 92.243.74.143:29494",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:28:58Z"
-    },
-    {
-      "id": "anonvpn:92.243.75.96:53334",
-      "source": "anonvpn",
-      "key": "92.243.75.96:53334",
-      "label": "DE · 92.243.75.96 · 92.243.75.96:53334",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 92.243.75.96:53334",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:09:11Z"
-    },
-    {
-      "id": "anonvpn:92.246.136.120:36734",
-      "source": "anonvpn",
-      "key": "92.246.136.120:36734",
-      "label": "DE · 92.246.136.120 · 92.246.136.120:36734",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 92.246.136.120:36734",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:28:08Z"
-    },
-    {
-      "id": "anonvpn:92.246.139.130:43204",
-      "source": "anonvpn",
-      "key": "92.246.139.130:43204",
-      "label": "DE · 92.246.139.130 · 92.246.139.130:43204",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 92.246.139.130:43204",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:14:31Z"
-    },
-    {
-      "id": "anonvpn:94.228.161.83:24104",
-      "source": "anonvpn",
-      "key": "94.228.161.83:24104",
-      "label": "NL · 94.228.161.83 · 94.228.161.83:24104",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 94.228.161.83:24104",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:17:00Z"
-    },
-    {
-      "id": "anonvpn:95.181.162.93:24514",
-      "source": "anonvpn",
-      "key": "95.181.162.93:24514",
-      "label": "NL · 95.181.162.93 · 95.181.162.93:24514",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 95.181.162.93:24514",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:26:03Z"
-    },
-    {
-      "id": "anonvpn:95.181.173.36:33704",
-      "source": "anonvpn",
-      "key": "95.181.173.36:33704",
-      "label": "US · 95.181.173.36 · 95.181.173.36:33704",
-      "scheme": "http",
-      "host": "",
-      "port": 0,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 95.181.173.36:33704",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:26:54Z"
-    },
     {
       "id": "browsec:lv",
       "source": "browsec",
@@ -1031,7 +50,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:frankfurt",
@@ -1047,7 +66,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:frankfurt_backup_10",
@@ -1063,7 +82,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:frankfurt_backup_11",
@@ -1079,7 +98,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:frankfurt_backup_13",
@@ -1095,7 +114,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:frankfurt_backup_14",
@@ -1111,7 +130,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:frankfurt_backup_15",
@@ -1127,7 +146,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:03Z"
     },
     {
       "id": "bunny:frankfurt_backup_16",
@@ -1143,7 +162,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:09Z"
     },
     {
       "id": "bunny:frankfurt_backup_17",
@@ -1159,7 +178,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:02Z"
+      "checked_at": "2026-12-08T03:08:15Z"
     },
     {
       "id": "bunny:frankfurt_backup_18",
@@ -1171,11 +190,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "79.137.207.196",
-      "ping_ms": 5038,
+      "ping_ms": 13463,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:frankfurt_backup_19",
@@ -1191,7 +210,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:11Z"
+      "checked_at": "2026-12-08T03:08:16Z"
     },
     {
       "id": "bunny:frankfurt_backup_20",
@@ -1207,7 +226,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:11Z"
+      "checked_at": "2026-12-08T03:08:16Z"
     },
     {
       "id": "bunny:frankfurt_backup_21",
@@ -1219,11 +238,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "79.137.207.219",
-      "ping_ms": 499,
+      "ping_ms": 7177,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:frankfurt_backup_22",
@@ -1239,7 +258,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:11Z"
+      "checked_at": "2026-12-08T03:08:16Z"
     },
     {
       "id": "bunny:frankfurt_backup_23",
@@ -1251,11 +270,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "79.137.207.123",
-      "ping_ms": 475,
+      "ping_ms": 4415,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:16Z"
     },
     {
       "id": "bunny:frankfurt_backup_24",
@@ -1271,7 +290,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:11Z"
+      "checked_at": "2026-12-08T03:08:16Z"
     },
     {
       "id": "bunny:frankfurt_backup_25",
@@ -1287,7 +306,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:11Z"
+      "checked_at": "2026-12-08T03:08:16Z"
     },
     {
       "id": "bunny:frankfurt_backup_26",
@@ -1303,7 +322,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:12Z"
+      "checked_at": "2026-12-08T03:08:20Z"
     },
     {
       "id": "bunny:frankfurt_backup_27",
@@ -1319,7 +338,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:12Z"
+      "checked_at": "2026-12-08T03:08:20Z"
     },
     {
       "id": "bunny:frankfurt_backup_28",
@@ -1335,7 +354,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:12Z"
+      "checked_at": "2026-12-08T03:08:20Z"
     },
     {
       "id": "bunny:frankfurt_backup_5",
@@ -1351,7 +370,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:frankfurt_backup_7",
@@ -1367,7 +386,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:frankfurt_backup_8",
@@ -1383,7 +402,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:frankfurt_backup_9",
@@ -1399,7 +418,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:netherlands_backup_10",
@@ -1415,7 +434,7 @@
       "status": "fail",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:11Z"
+      "checked_at": "2026-12-08T03:08:17Z"
     },
     {
       "id": "bunny:netherlands_backup_8",
@@ -1431,7 +450,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:11Z"
+      "checked_at": "2026-12-08T03:08:16Z"
     },
     {
       "id": "bunny:netherlands_backup_9",
@@ -1443,11 +462,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "176.124.203.31",
-      "ping_ms": 560,
+      "ping_ms": 789,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "bunny:netherlands_free",
@@ -1463,7 +482,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:11Z"
+      "checked_at": "2026-12-08T03:08:16Z"
     },
     {
       "id": "bunny:vienna_free",
@@ -1479,7 +498,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:11Z"
+      "checked_at": "2026-12-08T03:08:17Z"
     },
     {
       "id": "bunny:vienna_free_2",
@@ -1495,7 +514,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:11Z"
+      "checked_at": "2026-12-08T03:08:17Z"
     },
     {
       "id": "bunny:vienna_free_3",
@@ -1511,7 +530,7 @@
       "status": "fail",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:12Z"
+      "checked_at": "2026-12-08T03:08:18Z"
     },
     {
       "id": "bunny:vienna_free_5",
@@ -1527,7 +546,7 @@
       "status": "fail",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:12Z"
+      "checked_at": "2026-12-08T03:08:20Z"
     },
     {
       "id": "bunny:vienna_free_6",
@@ -1543,7 +562,7 @@
       "status": "fail",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:12Z"
+      "checked_at": "2026-12-08T03:08:20Z"
     },
     {
       "id": "censor:ct-relay-ru-09",
@@ -1555,11 +574,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 871,
+      "ping_ms": 867,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:04Z"
+      "checked_at": "2026-12-08T03:08:09Z"
     },
     {
       "id": "censor:ct-relay-ru-12",
@@ -1571,11 +590,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "157.173.3.186",
-      "ping_ms": 967,
+      "ping_ms": 929,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:01Z"
+      "checked_at": "2026-12-08T03:08:07Z"
     },
     {
       "id": "censor:ct-relay-ru-13",
@@ -1587,11 +606,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 874,
+      "ping_ms": 882,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:59Z"
+      "checked_at": "2026-12-08T03:08:04Z"
     },
     {
       "id": "censor:ct-relay-ru-14",
@@ -1603,11 +622,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 999,
+      "ping_ms": 946,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "dp:auto",
@@ -1615,15 +634,15 @@
       "key": "auto",
       "label": "Авто-пул · auto",
       "scheme": "http",
-      "host": "138.219.123.24",
-      "port": 9655,
+      "host": "141.98.171.193",
+      "port": 8000,
       "needs_auth": true,
-      "exit_ip": "138.219.123.24",
-      "ping_ms": 797,
+      "exit_ip": "141.98.171.193",
+      "ping_ms": 556,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "rusvpn:de-frankfurt",
@@ -1639,7 +658,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_18",
@@ -1651,11 +670,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "79.137.207.196",
-      "ping_ms": 5041,
+      "ping_ms": 9704,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:08Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_21",
@@ -1667,11 +686,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "79.137.207.219",
-      "ping_ms": 504,
+      "ping_ms": 7169,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:bunny:frankfurt_backup_23",
@@ -1683,11 +702,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "79.137.207.123",
-      "ping_ms": 455,
+      "ping_ms": 6977,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:bunny:netherlands_backup_9",
@@ -1699,11 +718,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "176.124.203.31",
-      "ping_ms": 567,
+      "ping_ms": 10656,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:censor:ct-relay-ru-09",
@@ -1715,11 +734,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 895,
+      "ping_ms": 867,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:59Z"
+      "checked_at": "2026-12-08T03:08:03Z"
     },
     {
       "id": "unified:censor:ct-relay-ru-12",
@@ -1731,11 +750,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "157.173.3.186",
-      "ping_ms": 972,
+      "ping_ms": 925,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:03Z"
+      "checked_at": "2026-12-08T03:08:07Z"
     },
     {
       "id": "unified:censor:ct-relay-ru-13",
@@ -1747,11 +766,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 886,
+      "ping_ms": 880,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:59Z"
+      "checked_at": "2026-12-08T03:08:03Z"
     },
     {
       "id": "unified:censor:ct-relay-ru-14",
@@ -1763,11 +782,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 931,
+      "ping_ms": 901,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:02Z"
+      "checked_at": "2026-12-08T03:08:08Z"
     },
     {
       "id": "unified:dp:auto",
@@ -1775,31 +794,15 @@
       "key": "dp:auto",
       "label": "Авто-пул · auto · dp:auto",
       "scheme": "http",
-      "host": "138.219.123.24",
-      "port": 9655,
+      "host": "141.98.171.193",
+      "port": 8000,
       "needs_auth": true,
-      "exit_ip": "138.219.123.24",
-      "ping_ms": 865,
+      "exit_ip": "141.98.171.193",
+      "ping_ms": 575,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:00Z"
-    },
-    {
-      "id": "unified:rusvpn:de-frankfurt",
-      "source": "unified",
-      "key": "rusvpn:de-frankfurt",
-      "label": "Франкфурт · Германия · de-frankfurt · rusvpn:de-frankfurt",
-      "scheme": "https",
-      "host": "ge.svayzinter.space",
-      "port": 443,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 7",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_18",
@@ -1815,7 +818,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:08Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_21",
@@ -1831,7 +834,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:unified:bunny:frankfurt_backup_23",
@@ -1847,7 +850,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:unified:bunny:netherlands_backup_9",
@@ -1863,7 +866,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:unified:censor:ct-relay-ru-09",
@@ -1875,11 +878,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 879,
+      "ping_ms": 1254,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:00Z"
+      "checked_at": "2026-12-08T03:08:04Z"
     },
     {
       "id": "unified:unified:censor:ct-relay-ru-12",
@@ -1891,11 +894,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "157.173.3.186",
-      "ping_ms": 957,
+      "ping_ms": 935,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:03Z"
+      "checked_at": "2026-12-08T03:08:07Z"
     },
     {
       "id": "unified:unified:censor:ct-relay-ru-13",
@@ -1907,11 +910,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 884,
+      "ping_ms": 869,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:00Z"
+      "checked_at": "2026-12-08T03:08:04Z"
     },
     {
       "id": "unified:unified:censor:ct-relay-ru-14",
@@ -1923,11 +926,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 937,
+      "ping_ms": 923,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:00Z"
+      "checked_at": "2026-12-08T03:08:05Z"
     },
     {
       "id": "unified:unified:dp:auto",
@@ -1935,31 +938,15 @@
       "key": "unified:dp:auto",
       "label": "Авто-пул · auto · dp:auto · unified:dp:auto",
       "scheme": "http",
-      "host": "23.236.148.3",
-      "port": 9087,
+      "host": "138.219.123.24",
+      "port": 9655,
       "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:03Z"
-    },
-    {
-      "id": "unified:unified:rusvpn:de-frankfurt",
-      "source": "unified",
-      "key": "unified:rusvpn:de-frankfurt",
-      "label": "Франкфурт · Германия · de-frankfurt · rusvpn:de-frankfurt · unified:rusvpn:de-frankfurt",
-      "scheme": "https",
-      "host": "ge.svayzinter.space",
-      "port": 443,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 7",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:unified:unified:censor:ct-relay-ru-09",
@@ -1971,11 +958,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 906,
+      "ping_ms": 884,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:00Z"
+      "checked_at": "2026-12-08T03:08:03Z"
     },
     {
       "id": "unified:unified:unified:censor:ct-relay-ru-12",
@@ -1987,11 +974,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "157.173.3.186",
-      "ping_ms": 993,
+      "ping_ms": 972,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:01Z"
+      "checked_at": "2026-12-08T03:08:07Z"
     },
     {
       "id": "unified:unified:unified:censor:ct-relay-ru-13",
@@ -2003,11 +990,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 869,
+      "ping_ms": 884,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:01Z"
+      "checked_at": "2026-12-08T03:08:04Z"
     },
     {
       "id": "unified:unified:unified:censor:ct-relay-ru-14",
@@ -2019,27 +1006,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 915,
+      "ping_ms": 902,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:01Z"
-    },
-    {
-      "id": "unified:unified:unified:rusvpn:de-frankfurt",
-      "source": "unified",
-      "key": "unified:unified:rusvpn:de-frankfurt",
-      "label": "Франкфурт · Германия · de-frankfurt · rusvpn:de-frankfurt · unified:rusvpn:de-frankfurt · unified:unified:rusvpn:de-frankfurt",
-      "scheme": "https",
-      "host": "ge.svayzinter.space",
-      "port": 443,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 7",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:06Z"
     },
     {
       "id": "unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2051,11 +1022,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 892,
+      "ping_ms": 861,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:59Z"
+      "checked_at": "2026-12-08T03:08:05Z"
     },
     {
       "id": "unified:unified:unified:unified:censor:ct-relay-ru-12",
@@ -2067,11 +1038,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "157.173.3.186",
-      "ping_ms": 941,
+      "ping_ms": 948,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:01Z"
+      "checked_at": "2026-12-08T03:08:08Z"
     },
     {
       "id": "unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2083,11 +1054,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 881,
+      "ping_ms": 858,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:59Z"
+      "checked_at": "2026-12-08T03:08:03Z"
     },
     {
       "id": "unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2099,27 +1070,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 935,
+      "ping_ms": 916,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:02Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:rusvpn:de-frankfurt",
-      "source": "unified",
-      "key": "unified:unified:unified:rusvpn:de-frankfurt",
-      "label": "Франкфурт · Германия · de-frankfurt · rusvpn:de-frankfurt · unified:rusvpn:de-frankfurt · unified:unified:rusvpn:de-frankfurt · unified:unified:unified:rusvpn:de-frankfurt",
-      "scheme": "https",
-      "host": "ge.svayzinter.space",
-      "port": 443,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 7",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:05Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2135,7 +1090,7 @@
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:04Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
@@ -2147,11 +1102,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "157.173.3.186",
-      "ping_ms": 1130,
+      "ping_ms": 935,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:02Z"
+      "checked_at": "2026-12-08T03:08:06Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2163,11 +1118,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 880,
+      "ping_ms": 857,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:59Z"
+      "checked_at": "2026-12-08T03:08:04Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2179,27 +1134,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 921,
+      "ping_ms": 889,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:02Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:rusvpn:de-frankfurt",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:rusvpn:de-frankfurt",
-      "label": "Франкфурт · Германия · de-frankfurt · rusvpn:de-frankfurt · unified:rusvpn:de-frankfurt · unified:unified:rusvpn:de-frankfurt · unified:unified:unified:rusvpn:de-frankfurt · unified:unified:unified:unified:rusvpn:de-frankfurt",
-      "scheme": "https",
-      "host": "ge.svayzinter.space",
-      "port": 443,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 7",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:06Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2211,11 +1150,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 866,
+      "ping_ms": 856,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:58Z"
+      "checked_at": "2026-12-08T03:08:03Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
@@ -2227,11 +1166,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "157.173.3.186",
-      "ping_ms": 933,
+      "ping_ms": 955,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:03Z"
+      "checked_at": "2026-12-08T03:08:08Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2243,11 +1182,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 868,
+      "ping_ms": 892,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:58Z"
+      "checked_at": "2026-12-08T03:08:04Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2259,27 +1198,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 932,
+      "ping_ms": 895,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:02Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:unified:rusvpn:de-frankfurt",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:unified:rusvpn:de-frankfurt",
-      "label": "Франкфурт · Германия · de-frankfurt · rusvpn:de-frankfurt · unified:rusvpn:de-frankfurt · unified:unified:rusvpn:de-frankfurt · unified:unified:unified:rusvpn:de-frankfurt · unified:unified:unified:unified:rusvpn:de-frankfurt · unified:unified:unified:unified:unified:rusvpn:de-frankfurt",
-      "scheme": "https",
-      "host": "ge.svayzinter.space",
-      "port": 443,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 7",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:05Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2291,11 +1214,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 842,
+      "ping_ms": 880,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:00Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
@@ -2307,11 +1230,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "157.173.3.186",
-      "ping_ms": 952,
+      "ping_ms": 927,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:02Z"
+      "checked_at": "2026-12-08T03:08:06Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2323,11 +1246,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 869,
+      "ping_ms": 866,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:00Z"
+      "checked_at": "2026-12-08T03:08:03Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2339,27 +1262,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 931,
+      "ping_ms": 912,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:01Z"
-    },
-    {
-      "id": "unified:unified:unified:unified:unified:unified:unified:rusvpn:de-frankfurt",
-      "source": "unified",
-      "key": "unified:unified:unified:unified:unified:unified:rusvpn:de-frankfurt",
-      "label": "Франкфурт · Германия · de-frankfurt · rusvpn:de-frankfurt · unified:rusvpn:de-frankfurt · unified:unified:rusvpn:de-frankfurt · unified:unified:unified:rusvpn:de-frankfurt · unified:unified:unified:unified:rusvpn:de-frankfurt · unified:unified:unified:unified:unified:rusvpn:de-frankfurt · unified:unified:unified:unified:unified:unified:rusvpn:de-frankfurt",
-      "scheme": "https",
-      "host": "ge.svayzinter.space",
-      "port": 443,
-      "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 7",
-      "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:57Z"
+      "checked_at": "2026-12-08T03:08:06Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2371,11 +1278,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 882,
+      "ping_ms": 916,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:59Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
@@ -2387,11 +1294,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "157.173.3.186",
-      "ping_ms": 971,
+      "ping_ms": 950,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:03Z"
+      "checked_at": "2026-12-08T03:08:07Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2403,11 +1310,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 859,
+      "ping_ms": 847,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:58Z"
+      "checked_at": "2026-12-08T03:08:03Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2419,11 +1326,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 931,
+      "ping_ms": 886,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:00Z"
+      "checked_at": "2026-12-08T03:08:05Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2435,11 +1342,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 857,
+      "ping_ms": 865,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:00Z"
+      "checked_at": "2026-12-08T03:08:04Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
@@ -2451,11 +1358,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "157.173.3.186",
-      "ping_ms": 991,
+      "ping_ms": 942,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:01Z"
+      "checked_at": "2026-12-08T03:08:07Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2467,11 +1374,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 903,
+      "ping_ms": 908,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:07:59Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2483,11 +1390,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 930,
+      "ping_ms": 900,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:02Z"
+      "checked_at": "2026-12-08T03:08:05Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2499,11 +1406,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 866,
+      "ping_ms": 927,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:01Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
@@ -2515,11 +1422,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "157.173.3.186",
-      "ping_ms": 953,
+      "ping_ms": 1148,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:02Z"
+      "checked_at": "2026-12-08T03:08:08Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2531,11 +1438,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 875,
+      "ping_ms": 853,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:01Z"
+      "checked_at": "2026-12-08T03:08:04Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2547,11 +1454,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 933,
+      "ping_ms": 889,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:01Z"
+      "checked_at": "2026-12-08T03:08:05Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
@@ -2563,11 +1470,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 888,
+      "ping_ms": 854,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:01Z"
+      "checked_at": "2026-12-08T03:08:02Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
@@ -2579,11 +1486,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "157.173.3.186",
-      "ping_ms": 972,
+      "ping_ms": 929,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:00Z"
+      "checked_at": "2026-12-08T03:08:07Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
@@ -2595,11 +1502,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 868,
+      "ping_ms": 896,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:02Z"
+      "checked_at": "2026-12-08T03:08:03Z"
     },
     {
       "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
@@ -2611,11 +1518,75 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 936,
+      "ping_ms": 898,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T02:08:02Z"
+      "checked_at": "2026-12-08T03:08:06Z"
+    },
+    {
+      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
+      "source": "unified",
+      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
+      "label": "CT · ct-relay-ru-09 · censor:ct-relay-ru-09 · unified:censor:ct-relay-ru-09 · unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-09",
+      "scheme": "https",
+      "host": "82.147.75.124",
+      "port": 45678,
+      "needs_auth": false,
+      "exit_ip": "109.61.17.211",
+      "ping_ms": 879,
+      "status": "ok",
+      "error": "",
+      "verified_by": "curl",
+      "checked_at": "2026-12-08T03:08:04Z"
+    },
+    {
+      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
+      "source": "unified",
+      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
+      "label": "CT · ct-relay-ru-12 · censor:ct-relay-ru-12 · unified:censor:ct-relay-ru-12 · unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-12",
+      "scheme": "https",
+      "host": "82.147.75.95",
+      "port": 45678,
+      "needs_auth": false,
+      "exit_ip": "157.173.3.186",
+      "ping_ms": 957,
+      "status": "ok",
+      "error": "",
+      "verified_by": "curl",
+      "checked_at": "2026-12-08T03:08:07Z"
+    },
+    {
+      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
+      "source": "unified",
+      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
+      "label": "CT · ct-relay-ru-13 · censor:ct-relay-ru-13 · unified:censor:ct-relay-ru-13 · unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-13",
+      "scheme": "https",
+      "host": "82.147.75.106",
+      "port": 45678,
+      "needs_auth": false,
+      "exit_ip": "109.61.17.211",
+      "ping_ms": 874,
+      "status": "ok",
+      "error": "",
+      "verified_by": "curl",
+      "checked_at": "2026-12-08T03:08:03Z"
+    },
+    {
+      "id": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
+      "source": "unified",
+      "key": "unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
+      "label": "CT · ct-relay-ru-14 · censor:ct-relay-ru-14 · unified:censor:ct-relay-ru-14 · unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14 · unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:unified:censor:ct-relay-ru-14",
+      "scheme": "https",
+      "host": "82.147.75.254",
+      "port": 45678,
+      "needs_auth": false,
+      "exit_ip": "89.124.11.27",
+      "ping_ms": 888,
+      "status": "ok",
+      "error": "",
+      "verified_by": "curl",
+      "checked_at": "2026-12-08T03:08:06Z"
     }
   ]
 }
