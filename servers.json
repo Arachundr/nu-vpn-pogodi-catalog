@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "built_at": "2026-12-08T22:44:02Z",
+  "built_at": "2026-12-08T23:17:10Z",
   "ttl_seconds": 1800,
   "baseline_ip": "80.234.77.96",
   "summary": {
@@ -20,25 +20,25 @@
       "total": 31,
       "alive": 4,
       "no_session": 11,
-      "median_ms": 544
+      "median_ms": 448
     },
     "censor": {
       "total": 4,
-      "alive": 3,
+      "alive": 4,
       "no_session": 0,
-      "median_ms": 933
+      "median_ms": 892
     },
     "dp": {
       "total": 1,
       "alive": 1,
       "no_session": 0,
-      "median_ms": 922
+      "median_ms": 768
     },
     "rusvpn": {
       "total": 1,
-      "alive": 1,
+      "alive": 0,
       "no_session": 0,
-      "median_ms": 890
+      "median_ms": null
     }
   },
   "places": {
@@ -47,11 +47,11 @@
         "place": "Германия",
         "short": "BN",
         "source": "bunny",
-        "best_id": "bunny:frankfurt_backup_18",
-        "host": "79.137.207.196",
+        "best_id": "bunny:frankfurt_backup_23",
+        "host": "79.137.207.123",
         "port": 6443,
         "scheme": "http",
-        "ping_ms": 531,
+        "ping_ms": 427,
         "alive": 3,
         "total": 23
       },
@@ -63,7 +63,7 @@
         "host": "176.124.203.31",
         "port": 6443,
         "scheme": "http",
-        "ping_ms": 1872,
+        "ping_ms": 486,
         "alive": 1,
         "total": 4
       },
@@ -71,12 +71,12 @@
         "place": "Россия",
         "short": "CT",
         "source": "censor",
-        "best_id": "censor:ct-relay-ru-09",
-        "host": "82.147.75.124",
+        "best_id": "censor:ct-relay-ru-13",
+        "host": "82.147.75.106",
         "port": 45678,
         "scheme": "https",
-        "ping_ms": 884,
-        "alive": 3,
+        "ping_ms": 869,
+        "alive": 4,
         "total": 4
       },
       "Россия|DP": {
@@ -87,19 +87,7 @@
         "host": "138.59.204.164",
         "port": 9673,
         "scheme": "http",
-        "ping_ms": 922,
-        "alive": 1,
-        "total": 1
-      },
-      "Германия|RV": {
-        "place": "Германия",
-        "short": "RV",
-        "source": "rusvpn",
-        "best_id": "rusvpn:de-frankfurt",
-        "host": "ge.svayzinter.space",
-        "port": 443,
-        "scheme": "https",
-        "ping_ms": 890,
+        "ping_ms": 768,
         "alive": 1,
         "total": 1
       }
@@ -118,15 +106,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "109.120.128.128",
-      "port": 50234,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:23:52Z"
+      "checked_at": "2026-12-08T23:13:25Z"
     },
     {
       "id": "anonvpn:109.120.128.129:31634",
@@ -140,15 +128,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "109.120.128.129",
-      "port": 31634,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:24:17Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:138.124.123.116:27644",
@@ -162,15 +150,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "138.124.123.116",
-      "port": 27644,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 138.124.123.116:27644",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:20:47Z"
+      "checked_at": "2026-12-08T23:10:30Z"
     },
     {
       "id": "anonvpn:138.124.123.46:50504",
@@ -184,15 +172,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "138.124.123.46",
-      "port": 50504,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:34:53Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:138.124.92.58:23894",
@@ -206,15 +194,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "138.124.92.58",
-      "port": 23894,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 138.124.92.58:23894",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:22:36Z"
+      "checked_at": "2026-12-08T23:12:10Z"
     },
     {
       "id": "anonvpn:147.45.37.236:45464",
@@ -236,7 +224,7 @@
       "status": "fail",
       "error": "TimeoutError: общий таймаут узла истёк",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "anonvpn:147.45.41.102:37564",
@@ -250,15 +238,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "147.45.41.102",
-      "port": 37564,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 147.45.41.102:37564",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:21:11Z"
+      "checked_at": "2026-12-08T23:10:55Z"
     },
     {
       "id": "anonvpn:147.45.41.105:44284",
@@ -272,15 +260,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "147.45.41.105",
-      "port": 44284,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:36:07Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:147.45.41.120:39524",
@@ -294,15 +282,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "147.45.41.120",
-      "port": 39524,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:34:02Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:185.103.103.6:47274",
@@ -324,7 +312,7 @@
       "status": "fail",
       "error": "TimeoutError: общий таймаут узла истёк",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "anonvpn:185.104.151.181:46154",
@@ -338,15 +326,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "185.104.151.181",
-      "port": 46154,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 185.104.151.181:46154",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:23:01Z"
+      "checked_at": "2026-12-08T23:12:35Z"
     },
     {
       "id": "anonvpn:185.173.144.234:57034",
@@ -360,15 +348,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "185.173.144.234",
-      "port": 57034,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 185.173.144.234:57034",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:20:21Z"
+      "checked_at": "2026-12-08T23:10:06Z"
     },
     {
       "id": "anonvpn:185.173.144.237:23084",
@@ -382,15 +370,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "185.173.144.237",
-      "port": 23084,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:26:25Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:193.106.220.202:56574",
@@ -404,15 +392,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "193.106.220.202",
-      "port": 56574,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:28:36Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:193.106.220.59:30084",
@@ -426,15 +414,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "193.106.220.59",
-      "port": 30084,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 193.106.220.59:30084",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "anonvpn:2.56.123.78:38044",
@@ -448,15 +436,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "2.56.123.78",
-      "port": 38044,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:39:26Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:2.56.125.164:56704",
@@ -470,15 +458,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "2.56.125.164",
-      "port": 56704,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:32:47Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:2.56.176.240:35044",
@@ -492,15 +480,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "2.56.176.240",
-      "port": 35044,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 2.56.176.240:35044",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "anonvpn:45.130.254.186:26844",
@@ -522,7 +510,7 @@
       "status": "fail",
       "error": "TimeoutError: общий таймаут узла истёк",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "anonvpn:45.15.144.199:59614",
@@ -544,7 +532,7 @@
       "status": "fail",
       "error": "TimeoutError: общий таймаут узла истёк",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "anonvpn:45.15.163.110:55164",
@@ -558,15 +546,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "45.15.163.110",
-      "port": 55164,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:30:18Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:45.15.163.111:39984",
@@ -580,15 +568,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "45.15.163.111",
-      "port": 39984,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:28:10Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:45.15.163.87:42284",
@@ -602,15 +590,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "45.15.163.87",
-      "port": 42284,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:33:37Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:45.15.171.190:42444",
@@ -624,15 +612,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "45.15.171.190",
-      "port": 42444,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:37:22Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:45.150.33.217:47564",
@@ -646,15 +634,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "45.150.33.217",
-      "port": 47564,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:39:52Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:45.158.185.46:21104",
@@ -668,15 +656,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "45.158.185.46",
-      "port": 21104,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:36:57Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:45.158.199.116:54554",
@@ -690,15 +678,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "45.158.199.116",
-      "port": 54554,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:39:02Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:45.159.144.4:26764",
@@ -712,15 +700,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "45.159.144.4",
-      "port": 26764,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:35:17Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:45.83.87.186:42904",
@@ -734,15 +722,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "45.83.87.186",
-      "port": 42904,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:29:02Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:45.83.87.219:40574",
@@ -756,15 +744,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "45.83.87.219",
-      "port": 40574,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:25:08Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:45.86.67.245:32444",
@@ -778,15 +766,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "45.86.67.245",
-      "port": 32444,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 45.86.67.245:32444",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "anonvpn:46.226.162.227:30064",
@@ -800,15 +788,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "46.226.162.227",
-      "port": 30064,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:31:32Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:46.226.162.242:39894",
@@ -822,15 +810,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "46.226.162.242",
-      "port": 39894,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:31:07Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:46.226.167.199:30134",
@@ -844,15 +832,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "46.226.167.199",
-      "port": 30134,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:29:52Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:77.221.156.215:22584",
@@ -866,15 +854,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "77.221.156.215",
-      "port": 22584,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:38:11Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:77.232.143.181:42894",
@@ -888,15 +876,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "77.232.143.181",
-      "port": 42894,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:25:33Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:79.137.199.133:28874",
@@ -910,15 +898,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "79.137.199.133",
-      "port": 28874,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:26:53Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:79.137.199.142:25014",
@@ -932,15 +920,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "79.137.199.142",
-      "port": 25014,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 79.137.199.142:25014",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:21:36Z"
+      "checked_at": "2026-12-08T23:11:20Z"
     },
     {
       "id": "anonvpn:79.137.206.42:49014",
@@ -954,15 +942,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "79.137.206.42",
-      "port": 49014,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:30:43Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:81.19.137.218:58854",
@@ -976,15 +964,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "81.19.137.218",
-      "port": 58854,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:32:22Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:81.19.137.22:45284",
@@ -998,15 +986,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "81.19.137.22",
-      "port": 45284,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 81.19.137.22:45284",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:37Z"
+      "checked_at": "2026-12-08T23:08:26Z"
     },
     {
       "id": "anonvpn:83.141.85.163:51494",
@@ -1020,15 +1008,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "83.141.85.163",
-      "port": 51494,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 83.141.85.163:51494",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:19:31Z"
+      "checked_at": "2026-12-08T23:09:16Z"
     },
     {
       "id": "anonvpn:83.141.86.225:24804",
@@ -1042,15 +1030,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "83.141.86.225",
-      "port": 24804,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 83.141.86.225:24804",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:19:56Z"
+      "checked_at": "2026-12-08T23:09:41Z"
     },
     {
       "id": "anonvpn:83.141.90.24:33294",
@@ -1064,15 +1052,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "83.141.90.24",
-      "port": 33294,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:31:58Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:83.141.91.175:38914",
@@ -1086,15 +1074,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "83.141.91.175",
-      "port": 38914,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:34:28Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:85.192.37.36:54784",
@@ -1108,15 +1096,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "85.192.37.36",
-      "port": 54784,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:27:45Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:85.192.63.75:26094",
@@ -1130,15 +1118,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "85.192.63.75",
-      "port": 26094,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:38:36Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:89.169.33.14:22154",
@@ -1152,15 +1140,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "89.169.33.14",
-      "port": 22154,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:29:27Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:89.169.33.22:38874",
@@ -1174,15 +1162,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "89.169.33.22",
-      "port": 38874,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 89.169.33.22:38874",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:22:01Z"
+      "checked_at": "2026-12-08T23:11:45Z"
     },
     {
       "id": "anonvpn:89.208.97.74:32184",
@@ -1196,15 +1184,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "89.208.97.74",
-      "port": 32184,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 89.208.97.74:32184",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "anonvpn:89.22.232.238:47094",
@@ -1226,7 +1214,7 @@
       "status": "fail",
       "error": "TimeoutError: общий таймаут узла истёк",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "anonvpn:91.108.241.125:20744",
@@ -1240,15 +1228,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "91.108.241.125",
-      "port": 20744,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 91.108.241.125:20744",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:23:27Z"
+      "checked_at": "2026-12-08T23:13:00Z"
     },
     {
       "id": "anonvpn:91.192.157.122:54924",
@@ -1262,15 +1250,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "91.192.157.122",
-      "port": 54924,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:25:59Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:91.196.161.44:45914",
@@ -1292,7 +1280,7 @@
       "status": "fail",
       "error": "TimeoutError: общий таймаут узла истёк",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "anonvpn:91.196.162.38:44654",
@@ -1306,15 +1294,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "91.196.162.38",
-      "port": 44654,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:33:12Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:92.243.75.96:20954",
@@ -1328,15 +1316,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "92.243.75.96",
-      "port": 20954,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: не удалось получить пароль для узла 92.243.75.96:20954",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:19:05Z"
+      "checked_at": "2026-12-08T23:08:51Z"
     },
     {
       "id": "anonvpn:92.246.136.120:48074",
@@ -1350,15 +1338,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "92.246.136.120",
-      "port": 48074,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:37:46Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:92.246.139.130:46074",
@@ -1372,15 +1360,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "92.246.139.130",
-      "port": 46074,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:24:43Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:94.228.161.83:35554",
@@ -1394,15 +1382,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "94.228.161.83",
-      "port": 35554,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:27:19Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:95.181.162.93:25324",
@@ -1416,15 +1404,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "95.181.162.93",
-      "port": 25324,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:35:42Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "anonvpn:95.181.173.36:38064",
@@ -1438,15 +1426,15 @@
         "anonvpn"
       ],
       "scheme": "http",
-      "host": "95.181.173.36",
-      "port": 38064,
-      "needs_auth": true,
+      "host": "",
+      "port": 0,
+      "needs_auth": false,
       "exit_ip": "",
       "ping_ms": null,
       "status": "fail",
-      "error": "TimeoutError: общий таймаут узла истёк",
+      "error": "ProviderError: anonvpn: сервер отдал пустой или тестовый список, узлов нет",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:36:32Z"
+      "checked_at": "2026-12-08T23:13:27Z"
     },
     {
       "id": "browsec:lv",
@@ -1468,7 +1456,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "bunny:frankfurt",
@@ -1490,7 +1478,7 @@
       "status": "no-session",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:19Z"
+      "checked_at": "2026-12-08T23:08:07Z"
     },
     {
       "id": "bunny:frankfurt_backup_10",
@@ -1512,7 +1500,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:19:48Z"
+      "checked_at": "2026-12-08T23:09:35Z"
     },
     {
       "id": "bunny:frankfurt_backup_11",
@@ -1534,7 +1522,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:20:14Z"
+      "checked_at": "2026-12-08T23:10:02Z"
     },
     {
       "id": "bunny:frankfurt_backup_13",
@@ -1556,7 +1544,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:20:41Z"
+      "checked_at": "2026-12-08T23:10:28Z"
     },
     {
       "id": "bunny:frankfurt_backup_14",
@@ -1578,7 +1566,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:21:07Z"
+      "checked_at": "2026-12-08T23:10:54Z"
     },
     {
       "id": "bunny:frankfurt_backup_15",
@@ -1600,7 +1588,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:21:33Z"
+      "checked_at": "2026-12-08T23:11:20Z"
     },
     {
       "id": "bunny:frankfurt_backup_16",
@@ -1622,7 +1610,7 @@
       "status": "no-session",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:21:59Z"
+      "checked_at": "2026-12-08T23:11:46Z"
     },
     {
       "id": "bunny:frankfurt_backup_17",
@@ -1644,7 +1632,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:22:04Z"
+      "checked_at": "2026-12-08T23:11:51Z"
     },
     {
       "id": "bunny:frankfurt_backup_18",
@@ -1662,11 +1650,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "79.137.207.196",
-      "ping_ms": 531,
+      "ping_ms": 457,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:13Z"
+      "checked_at": "2026-12-08T23:08:04Z"
     },
     {
       "id": "bunny:frankfurt_backup_19",
@@ -1688,7 +1676,7 @@
       "status": "no-session",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:22:30Z"
+      "checked_at": "2026-12-08T23:12:17Z"
     },
     {
       "id": "bunny:frankfurt_backup_20",
@@ -1710,7 +1698,7 @@
       "status": "no-session",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:22:35Z"
+      "checked_at": "2026-12-08T23:12:22Z"
     },
     {
       "id": "bunny:frankfurt_backup_21",
@@ -1728,11 +1716,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "79.137.207.219",
-      "ping_ms": 555,
+      "ping_ms": 440,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:14Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "bunny:frankfurt_backup_22",
@@ -1754,7 +1742,7 @@
       "status": "no-session",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:22:39Z"
+      "checked_at": "2026-12-08T23:12:26Z"
     },
     {
       "id": "bunny:frankfurt_backup_23",
@@ -1772,11 +1760,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "79.137.207.123",
-      "ping_ms": 534,
+      "ping_ms": 427,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:03Z"
     },
     {
       "id": "bunny:frankfurt_backup_24",
@@ -1798,7 +1786,7 @@
       "status": "no-session",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:22:44Z"
+      "checked_at": "2026-12-08T23:12:31Z"
     },
     {
       "id": "bunny:frankfurt_backup_25",
@@ -1820,7 +1808,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:22:49Z"
+      "checked_at": "2026-12-08T23:12:36Z"
     },
     {
       "id": "bunny:frankfurt_backup_26",
@@ -1842,7 +1830,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:23:39Z"
+      "checked_at": "2026-12-08T23:13:25Z"
     },
     {
       "id": "bunny:frankfurt_backup_27",
@@ -1864,7 +1852,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:24:05Z"
+      "checked_at": "2026-12-08T23:13:51Z"
     },
     {
       "id": "bunny:frankfurt_backup_28",
@@ -1886,7 +1874,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:24:31Z"
+      "checked_at": "2026-12-08T23:14:17Z"
     },
     {
       "id": "bunny:frankfurt_backup_5",
@@ -1908,7 +1896,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:24Z"
+      "checked_at": "2026-12-08T23:08:12Z"
     },
     {
       "id": "bunny:frankfurt_backup_7",
@@ -1930,7 +1918,7 @@
       "status": "no-session",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:50Z"
+      "checked_at": "2026-12-08T23:08:38Z"
     },
     {
       "id": "bunny:frankfurt_backup_8",
@@ -1952,7 +1940,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:55Z"
+      "checked_at": "2026-12-08T23:08:43Z"
     },
     {
       "id": "bunny:frankfurt_backup_9",
@@ -1974,7 +1962,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:19:21Z"
+      "checked_at": "2026-12-08T23:09:09Z"
     },
     {
       "id": "bunny:netherlands_backup_10",
@@ -1996,7 +1984,7 @@
       "status": "no-session",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:23:18Z"
+      "checked_at": "2026-12-08T23:13:04Z"
     },
     {
       "id": "bunny:netherlands_backup_8",
@@ -2018,7 +2006,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:23:16Z"
+      "checked_at": "2026-12-08T23:13:03Z"
     },
     {
       "id": "bunny:netherlands_backup_9",
@@ -2036,11 +2024,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "176.124.203.31",
-      "ping_ms": 1872,
+      "ping_ms": 486,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:16Z"
+      "checked_at": "2026-12-08T23:08:06Z"
     },
     {
       "id": "bunny:netherlands_free",
@@ -2062,7 +2050,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:23:15Z"
+      "checked_at": "2026-12-08T23:13:02Z"
     },
     {
       "id": "bunny:vienna_free",
@@ -2084,7 +2072,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:23:22Z"
+      "checked_at": "2026-12-08T23:13:09Z"
     },
     {
       "id": "bunny:vienna_free_3",
@@ -2106,7 +2094,7 @@
       "status": "no-session",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:23:25Z"
+      "checked_at": "2026-12-08T23:13:11Z"
     },
     {
       "id": "bunny:vienna_free_5",
@@ -2128,7 +2116,7 @@
       "status": "no-session",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:23:29Z"
+      "checked_at": "2026-12-08T23:13:16Z"
     },
     {
       "id": "bunny:vienna_free_6",
@@ -2150,7 +2138,7 @@
       "status": "no-session",
       "error": "ProviderError: api http 503 {\"success\":false,\"error\":\"proxy_auth_session_unavailable\"}",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:23:34Z"
+      "checked_at": "2026-12-08T23:13:20Z"
     },
     {
       "id": "censor:ct-relay-ru-09",
@@ -2168,11 +2156,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 884,
+      "ping_ms": 874,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:28Z"
+      "checked_at": "2026-12-08T23:08:08Z"
     },
     {
       "id": "censor:ct-relay-ru-12",
@@ -2189,12 +2177,12 @@
       "host": "82.147.75.95",
       "port": 45678,
       "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 56",
+      "exit_ip": "157.173.3.186",
+      "ping_ms": 948,
+      "status": "ok",
+      "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:16Z"
+      "checked_at": "2026-12-08T23:08:06Z"
     },
     {
       "id": "censor:ct-relay-ru-13",
@@ -2212,11 +2200,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 933,
+      "ping_ms": 869,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:13Z"
+      "checked_at": "2026-12-08T23:08:04Z"
     },
     {
       "id": "censor:ct-relay-ru-14",
@@ -2234,11 +2222,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 1087,
+      "ping_ms": 909,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "dp:auto",
@@ -2256,11 +2244,11 @@
       "port": 9673,
       "needs_auth": true,
       "exit_ip": "138.59.204.164",
-      "ping_ms": 922,
+      "ping_ms": 768,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     },
     {
       "id": "rusvpn:de-frankfurt",
@@ -2277,12 +2265,12 @@
       "host": "ge.svayzinter.space",
       "port": 443,
       "needs_auth": false,
-      "exit_ip": "79.137.202.11",
-      "ping_ms": 890,
-      "status": "ok",
-      "error": "",
+      "exit_ip": "",
+      "ping_ms": null,
+      "status": "fail",
+      "error": "RuntimeError: curl: код возврата 7",
       "verified_by": "curl",
-      "checked_at": "2026-12-08T22:18:11Z"
+      "checked_at": "2026-12-08T23:08:01Z"
     }
   ]
 }
