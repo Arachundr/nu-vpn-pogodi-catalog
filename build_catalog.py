@@ -20,8 +20,41 @@ CURL_FALLBACK = r"C:/Windows/System32/curl.exe"
 NODE_TIMEOUT = 15.0
 BASELINE_TIMEOUT = 10.0
 
-SOURCE_CONCURRENCY = {"censor": 1}
-SOURCE_PAUSE_SEC = {"censor": 1.5}
+SOURCE_CONCURRENCY = {"censor": 1, "bunny": 1}
+SOURCE_PAUSE_SEC = {"censor": 1.5, "bunny": 1.0}
+
+SOURCE_PRIORITY = {
+    "bunny": 0,
+    "censor": 1,
+    "dp": 2,
+    "rusvpn": 3,
+    "anonvpn": 4,
+    "browsec": 5,
+}
+SHORT_BY_SOURCE = {
+    "bunny": "BN",
+    "censor": "CT",
+    "dp": "DP",
+    "rusvpn": "RV",
+    "anonvpn": "AV",
+    "browsec": "BR",
+}
+COUNTRY_BY_CODE = {
+    "SE": "Швеция",
+    "FI": "Финляндия",
+    "US": "США",
+    "GB": "Британия",
+    "PL": "Польша",
+    "DE": "Германия",
+    "NL": "Нидерланды",
+}
+PLACE_RULES = (
+    (("frankfurt", "germany", "de-"), "Германия"),
+    (("netherlands", "nl-", "amsterdam"), "Нидерланды"),
+    (("vienna", "at-"), "Австрия"),
+    (("ct-relay", "censor"), "Россия"),
+    (("dp", "vpg"), "Россия"),
+)
 
 
 def _iso_now():
@@ -112,10 +145,21 @@ def collect_servers(registry, per_source):
     for name, provider in registry.items():
         if not getattr(provider, "enabled", True):
             continue
-        try:
-            nodes = list(provider.servers())
-        except Exception as exc:
-            print(f"[warn] {name}: servers() failed: {type(exc).__name__}: {exc}")
+        url = str(getattr(provider, "url", "") or "")
+        if (getattr(provider, "type", None) == "unified" or name == "unified"
+                or "nu-vpn-pogodi-catalog" in url):
+            continue
+        nodes = None
+        for attempt in range(2):
+            try:
+                nodes = list(provider.servers())
+                break
+            except Exception as exc:
+                if attempt:
+                    print(f"[warn] {name}: servers() failed: {type(exc).__name__}: {exc}")
+                else:
+                    time.sleep(2)
+        if nodes is None:
             continue
         if per_source > 0:
             nodes = nodes[:per_source]
@@ -124,22 +168,95 @@ def collect_servers(registry, per_source):
     return items
 
 
-def _make_label(title, key):
-    if not title or title == key:
-        return key
-    if key in title:
-        return title
-    return f"{title} · {key}"
+def short_for(source):
+    return SHORT_BY_SOURCE.get(str(source), "??")
+
+
+def place_for(source, title, key):
+    signature = f"{title} {key} {source}".lower()
+    if source == "anonvpn":
+        return COUNTRY_BY_CODE.get(str(title).strip()[:2].upper(), "Другое")
+    if source == "browsec" and "lv" in signature:
+        return "Латвия"
+    for needles, place in PLACE_RULES:
+        if any(needle in signature for needle in needles):
+            return place
+    return "Другое"
+
+
+def _rank(rec):
+    ping = rec.get("ping_ms")
+    return (SOURCE_PRIORITY.get(rec["source"], 99),
+            float("inf") if ping is None else ping)
+
+
+def dedupe_servers(servers):
+    """Схлопывает адреса scheme+host+port, сохраняя все источники."""
+    by_address = {}
+    result = []
+    for rec in servers:
+        if not rec.get("host"):
+            result.append(rec)
+            continue
+        address = (rec.get("scheme"), rec["host"], rec.get("port"))
+        current = by_address.get(address)
+        if current is None:
+            current = dict(rec)
+            current["sources"] = list(rec.get("sources") or [rec["source"]])
+            by_address[address] = current
+            result.append(current)
+            continue
+        for source in rec.get("sources") or [rec["source"]]:
+            if source not in current["sources"]:
+                current["sources"].append(source)
+        if _rank(rec) < _rank(current):
+            current.update({key: value for key, value in rec.items()
+                            if key != "sources"})
+    for rec in result:
+        rec["sources"] = sorted(set(rec.get("sources") or [rec["source"]]))
+    return result
+
+
+def build_places(servers):
+    """Лучший ok-узел на каждую пару place+short."""
+    groups = {}
+    for rec in servers:
+        if rec.get("status") == "ok":
+            groups.setdefault((rec["place"], rec["short"]), []).append(rec)
+    result = {}
+    for (place, short), members in groups.items():
+        best = min(members, key=lambda r: (_rank(r)[1], r["id"]))
+        total = sum(1 for r in servers
+                    if r["place"] == place and r["short"] == short)
+        result[f"{place}|{short}"] = {
+            "place": place,
+            "short": short,
+            "source": best["source"],
+            "best_id": best["id"],
+            "host": best["host"],
+            "port": best["port"],
+            "scheme": best["scheme"],
+            "ping_ms": best["ping_ms"],
+            "alive": len(members),
+            "total": total,
+        }
+    return {"groups": result}
 
 
 def check_item(item, baseline_ip):
     source, provider, title, key = item
     creds = []
+    place = place_for(source, title, key)
+    short = short_for(source)
     record = {
         "id": f"{source}:{key}",
         "source": source,
         "key": key,
-        "label": _make_label(title, key),
+        "title": str(title),
+        "place": place,
+        "short": short,
+        "label": f"{place} · {short}",
+        "sources": [source],
         "scheme": "http",
         "host": "",
         "port": 0,
@@ -153,7 +270,20 @@ def check_item(item, baseline_ip):
     }
     deadline = time.monotonic() + NODE_TIMEOUT
     try:
-        session = provider.get(key)
+        session = None
+        for attempt in range(2):
+            try:
+                session = provider.get(key)
+                break
+            except providers.ProviderError as exc:
+                if source != "bunny":
+                    raise
+                if attempt == 0:
+                    time.sleep(3)
+                    continue
+                record["status"] = "no-session"
+                record["error"] = sanitize(f"ProviderError: {exc}", creds)
+                return record
         if not isinstance(session, dict) or not session.get("host"):
             raise RuntimeError("провайдер не вернул сессию")
         user = session.get("username") or ""
@@ -165,7 +295,13 @@ def check_item(item, baseline_ip):
             "port": int(session["port"]),
             "needs_auth": bool(user or password),
         })
-        exit_ip, ping_ms = probe_node(session, deadline)
+        try:
+            exit_ip, ping_ms = probe_node(session, deadline)
+        except RuntimeError as exc:
+            if "код возврата 28" not in str(exc):
+                raise
+            time.sleep(2)
+            exit_ip, ping_ms = probe_node(session, time.monotonic() + 10)
         record["exit_ip"] = exit_ip
         record["ping_ms"] = ping_ms
         if baseline_ip and exit_ip == baseline_ip:
@@ -199,11 +335,14 @@ def build_summary(servers):
     summary = {}
     for rec in servers:
         entry = summary.setdefault(
-            rec["source"], {"total": 0, "alive": 0, "median_ms": None, "_pings": []})
+            rec["source"], {"total": 0, "alive": 0, "no_session": 0,
+                            "median_ms": None, "_pings": []})
         entry["total"] += 1
         if rec["status"] == "ok":
             entry["alive"] += 1
             entry["_pings"].append(rec["ping_ms"])
+        elif rec["status"] == "no-session":
+            entry["no_session"] += 1
     for entry in summary.values():
         pings = entry.pop("_pings")
         entry["median_ms"] = int(round(statistics.median(pings))) if pings else None
@@ -211,16 +350,17 @@ def build_summary(servers):
 
 
 def print_report(servers, summary):
-    print(f"{'источник':<10} | {'узел':<28} | {'статус':<6} | {'мс':>6} | exit_ip")
-    print("-" * 78)
+    print(f"{'источник':<10} | {'узел':<28} | {'статус':<10} | {'мс':>6} | exit_ip")
+    print("-" * 82)
     for rec in servers:
         ping = "-" if rec["ping_ms"] is None else str(rec["ping_ms"])
         print(f"{rec['source']:<10} | {rec['key']:<28.28} | "
-              f"{rec['status']:<6} | {ping:>6} | {rec['exit_ip']}")
+              f"{rec['status']:<10} | {ping:>6} | {rec['exit_ip']}")
     print()
     for source, entry in summary.items():
         median = "-" if entry["median_ms"] is None else entry["median_ms"]
-        print(f"{source}: total={entry['total']} alive={entry['alive']} median={median}")
+        print(f"{source}: total={entry['total']} alive={entry['alive']} "
+              f"no_session={entry['no_session']} median={median}")
 
 
 def main(argv=None):
@@ -271,6 +411,7 @@ def main(argv=None):
                 for source, source_items in groups.items()]
             for future in concurrent.futures.as_completed(futures):
                 servers.extend(future.result())
+    servers = dedupe_servers(servers)
     servers.sort(key=lambda r: (r["source"], r["id"]))
 
     summary = build_summary(servers)
@@ -280,6 +421,7 @@ def main(argv=None):
         "ttl_seconds": 1800,
         "baseline_ip": baseline_ip or "",
         "summary": summary,
+        "places": build_places(servers),
         "servers": servers,
     }
     with open(out_path, "w", encoding="utf-8") as fh:
