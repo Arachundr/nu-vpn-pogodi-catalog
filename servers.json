@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "built_at": "2026-12-15T01:15:26Z",
+  "built_at": "2026-12-15T02:17:09Z",
   "ttl_seconds": 1800,
   "baseline_ip": "80.234.77.96",
   "summary": {
@@ -14,25 +14,25 @@
       "total": 31,
       "alive": 4,
       "no_session": 11,
-      "median_ms": 452
+      "median_ms": 446
     },
     "censor": {
       "total": 6,
-      "alive": 6,
+      "alive": 5,
       "no_session": 0,
-      "median_ms": 896
+      "median_ms": 935
     },
     "dp": {
       "total": 1,
-      "alive": 0,
+      "alive": 1,
       "no_session": 0,
-      "median_ms": null
+      "median_ms": 462
     },
     "rusvpn": {
       "total": 1,
-      "alive": 0,
+      "alive": 1,
       "no_session": 0,
-      "median_ms": null
+      "median_ms": 700
     }
   },
   "places": {
@@ -41,11 +41,11 @@
         "place": "Германия",
         "short": "BN",
         "source": "bunny",
-        "best_id": "bunny:frankfurt_backup_18",
-        "host": "79.137.207.196",
+        "best_id": "bunny:frankfurt_backup_23",
+        "host": "79.137.207.123",
         "port": 6443,
         "scheme": "http",
-        "ping_ms": 429,
+        "ping_ms": 432,
         "alive": 3,
         "total": 23
       },
@@ -57,7 +57,7 @@
         "host": "176.124.203.31",
         "port": 6443,
         "scheme": "http",
-        "ping_ms": 473,
+        "ping_ms": 504,
         "alive": 1,
         "total": 4
       },
@@ -65,13 +65,37 @@
         "place": "Россия",
         "short": "CT",
         "source": "censor",
-        "best_id": "censor:ct-relay-ru-10",
-        "host": "31.58.191.83",
+        "best_id": "censor:ct-relay-ru-11",
+        "host": "31.58.191.65",
         "port": 45678,
         "scheme": "https",
-        "ping_ms": 551,
-        "alive": 6,
+        "ping_ms": 594,
+        "alive": 5,
         "total": 6
+      },
+      "Россия|DP": {
+        "place": "Россия",
+        "short": "DP",
+        "source": "dp",
+        "best_id": "dp:auto",
+        "host": "45.130.130.220",
+        "port": 8000,
+        "scheme": "http",
+        "ping_ms": 462,
+        "alive": 1,
+        "total": 1
+      },
+      "Германия|RV": {
+        "place": "Германия",
+        "short": "RV",
+        "source": "rusvpn",
+        "best_id": "rusvpn:de-frankfurt",
+        "host": "ge.svayzinter.space",
+        "port": 443,
+        "scheme": "https",
+        "ping_ms": 700,
+        "alive": 1,
+        "total": 1
       }
     }
   },
@@ -96,7 +120,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:49Z"
+      "checked_at": "2026-12-15T02:10:31Z"
     },
     {
       "id": "bunny:frankfurt",
@@ -118,7 +142,7 @@
       "status": "no-session",
       "error": "ProviderError: api unavailable for frankfurt (596s)",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:55Z"
+      "checked_at": "2026-12-15T02:10:38Z"
     },
     {
       "id": "bunny:frankfurt_backup_10",
@@ -140,7 +164,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:10:22Z"
+      "checked_at": "2026-12-15T02:12:05Z"
     },
     {
       "id": "bunny:frankfurt_backup_11",
@@ -162,7 +186,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:10:48Z"
+      "checked_at": "2026-12-15T02:12:31Z"
     },
     {
       "id": "bunny:frankfurt_backup_13",
@@ -184,7 +208,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:11:14Z"
+      "checked_at": "2026-12-15T02:12:57Z"
     },
     {
       "id": "bunny:frankfurt_backup_14",
@@ -206,7 +230,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:11:40Z"
+      "checked_at": "2026-12-15T02:13:24Z"
     },
     {
       "id": "bunny:frankfurt_backup_15",
@@ -228,7 +252,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:12:07Z"
+      "checked_at": "2026-12-15T02:13:50Z"
     },
     {
       "id": "bunny:frankfurt_backup_16",
@@ -250,7 +274,7 @@
       "status": "no-session",
       "error": "ProviderError: api unavailable for frankfurt_backup_16 (596s)",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:12:33Z"
+      "checked_at": "2026-12-15T02:14:16Z"
     },
     {
       "id": "bunny:frankfurt_backup_17",
@@ -272,7 +296,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:12:37Z"
+      "checked_at": "2026-12-15T02:14:20Z"
     },
     {
       "id": "bunny:frankfurt_backup_18",
@@ -290,11 +314,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "79.137.207.196",
-      "ping_ms": 429,
+      "ping_ms": 434,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:52Z"
+      "checked_at": "2026-12-15T02:10:31Z"
     },
     {
       "id": "bunny:frankfurt_backup_19",
@@ -316,7 +340,7 @@
       "status": "no-session",
       "error": "ProviderError: api unavailable for frankfurt_backup_19 (596s)",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:13:03Z"
+      "checked_at": "2026-12-15T02:14:46Z"
     },
     {
       "id": "bunny:frankfurt_backup_20",
@@ -338,7 +362,7 @@
       "status": "no-session",
       "error": "ProviderError: api unavailable for frankfurt_backup_20 (596s)",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:13:08Z"
+      "checked_at": "2026-12-15T02:14:51Z"
     },
     {
       "id": "bunny:frankfurt_backup_21",
@@ -360,7 +384,7 @@
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:49Z"
+      "checked_at": "2026-12-15T02:10:35Z"
     },
     {
       "id": "bunny:frankfurt_backup_22",
@@ -382,7 +406,7 @@
       "status": "no-session",
       "error": "ProviderError: api unavailable for frankfurt_backup_22 (596s)",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:13:12Z"
+      "checked_at": "2026-12-15T02:14:55Z"
     },
     {
       "id": "bunny:frankfurt_backup_23",
@@ -400,11 +424,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "79.137.207.123",
-      "ping_ms": 444,
+      "ping_ms": 432,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:50Z"
+      "checked_at": "2026-12-15T02:10:33Z"
     },
     {
       "id": "bunny:frankfurt_backup_24",
@@ -426,7 +450,7 @@
       "status": "no-session",
       "error": "ProviderError: api unavailable for frankfurt_backup_24 (596s)",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:13:16Z"
+      "checked_at": "2026-12-15T02:14:59Z"
     },
     {
       "id": "bunny:frankfurt_backup_25",
@@ -448,7 +472,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:13:20Z"
+      "checked_at": "2026-12-15T02:15:03Z"
     },
     {
       "id": "bunny:frankfurt_backup_26",
@@ -470,7 +494,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:14:08Z"
+      "checked_at": "2026-12-15T02:15:51Z"
     },
     {
       "id": "bunny:frankfurt_backup_27",
@@ -492,7 +516,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:14:34Z"
+      "checked_at": "2026-12-15T02:16:17Z"
     },
     {
       "id": "bunny:frankfurt_backup_28",
@@ -514,7 +538,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:15:00Z"
+      "checked_at": "2026-12-15T02:16:43Z"
     },
     {
       "id": "bunny:frankfurt_backup_5",
@@ -536,7 +560,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:59Z"
+      "checked_at": "2026-12-15T02:10:42Z"
     },
     {
       "id": "bunny:frankfurt_backup_7",
@@ -558,7 +582,7 @@
       "status": "no-session",
       "error": "ProviderError: api unavailable for frankfurt_backup_7 (596s)",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:09:25Z"
+      "checked_at": "2026-12-15T02:11:08Z"
     },
     {
       "id": "bunny:frankfurt_backup_8",
@@ -580,7 +604,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:09:29Z"
+      "checked_at": "2026-12-15T02:11:12Z"
     },
     {
       "id": "bunny:frankfurt_backup_9",
@@ -602,7 +626,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 28",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:09:56Z"
+      "checked_at": "2026-12-15T02:11:39Z"
     },
     {
       "id": "bunny:netherlands_backup_10",
@@ -624,7 +648,7 @@
       "status": "no-session",
       "error": "ProviderError: api unavailable for netherlands_backup_10 (596s)",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:13:49Z"
+      "checked_at": "2026-12-15T02:15:32Z"
     },
     {
       "id": "bunny:netherlands_backup_8",
@@ -646,7 +670,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:13:48Z"
+      "checked_at": "2026-12-15T02:15:31Z"
     },
     {
       "id": "bunny:netherlands_backup_9",
@@ -664,11 +688,11 @@
       "port": 6443,
       "needs_auth": true,
       "exit_ip": "176.124.203.31",
-      "ping_ms": 473,
+      "ping_ms": 504,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:53Z"
+      "checked_at": "2026-12-15T02:10:36Z"
     },
     {
       "id": "bunny:netherlands_free",
@@ -690,7 +714,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:13:46Z"
+      "checked_at": "2026-12-15T02:15:29Z"
     },
     {
       "id": "bunny:vienna_free",
@@ -712,7 +736,7 @@
       "status": "fail",
       "error": "RuntimeError: curl: код возврата 5",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:13:53Z"
+      "checked_at": "2026-12-15T02:15:36Z"
     },
     {
       "id": "bunny:vienna_free_3",
@@ -734,7 +758,7 @@
       "status": "no-session",
       "error": "ProviderError: api unavailable for vienna_free_3 (596s)",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:13:55Z"
+      "checked_at": "2026-12-15T02:15:38Z"
     },
     {
       "id": "bunny:vienna_free_5",
@@ -756,7 +780,7 @@
       "status": "no-session",
       "error": "ProviderError: api unavailable for vienna_free_5 (596s)",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:13:59Z"
+      "checked_at": "2026-12-15T02:15:42Z"
     },
     {
       "id": "bunny:vienna_free_6",
@@ -778,7 +802,7 @@
       "status": "no-session",
       "error": "ProviderError: api unavailable for vienna_free_6 (596s)",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:14:04Z"
+      "checked_at": "2026-12-15T02:15:47Z"
     },
     {
       "id": "censor:ct-relay-ru-09",
@@ -796,11 +820,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 899,
+      "ping_ms": 1079,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:09:00Z"
+      "checked_at": "2026-12-15T02:10:52Z"
     },
     {
       "id": "censor:ct-relay-ru-10",
@@ -818,11 +842,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 551,
+      "ping_ms": 627,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:58Z"
+      "checked_at": "2026-12-15T02:10:50Z"
     },
     {
       "id": "censor:ct-relay-ru-11",
@@ -840,11 +864,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 586,
+      "ping_ms": 594,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:56Z"
+      "checked_at": "2026-12-15T02:10:48Z"
     },
     {
       "id": "censor:ct-relay-ru-12",
@@ -861,12 +885,12 @@
       "host": "82.147.75.95",
       "port": 45678,
       "needs_auth": false,
-      "exit_ip": "157.173.3.186",
-      "ping_ms": 926,
-      "status": "ok",
-      "error": "",
+      "exit_ip": "",
+      "ping_ms": null,
+      "status": "fail",
+      "error": "RuntimeError: curl: код возврата 56",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:53Z"
+      "checked_at": "2026-12-15T02:10:36Z"
     },
     {
       "id": "censor:ct-relay-ru-13",
@@ -884,11 +908,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "109.61.17.211",
-      "ping_ms": 892,
+      "ping_ms": 1089,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:51Z"
+      "checked_at": "2026-12-15T02:10:34Z"
     },
     {
       "id": "censor:ct-relay-ru-14",
@@ -906,11 +930,11 @@
       "port": 45678,
       "needs_auth": false,
       "exit_ip": "89.124.11.27",
-      "ping_ms": 909,
+      "ping_ms": 935,
       "status": "ok",
       "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:49Z"
+      "checked_at": "2026-12-15T02:10:31Z"
     },
     {
       "id": "dp:auto",
@@ -924,15 +948,15 @@
         "dp"
       ],
       "scheme": "http",
-      "host": "141.98.171.193",
+      "host": "45.130.130.220",
       "port": 8000,
       "needs_auth": true,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 28",
+      "exit_ip": "45.130.130.220",
+      "ping_ms": 462,
+      "status": "ok",
+      "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:49Z"
+      "checked_at": "2026-12-15T02:10:31Z"
     },
     {
       "id": "rusvpn:de-frankfurt",
@@ -949,12 +973,12 @@
       "host": "ge.svayzinter.space",
       "port": 443,
       "needs_auth": false,
-      "exit_ip": "",
-      "ping_ms": null,
-      "status": "fail",
-      "error": "RuntimeError: curl: код возврата 7",
+      "exit_ip": "79.137.202.11",
+      "ping_ms": 700,
+      "status": "ok",
+      "error": "",
       "verified_by": "curl",
-      "checked_at": "2026-12-15T01:08:49Z"
+      "checked_at": "2026-12-15T02:10:31Z"
     }
   ]
 }
