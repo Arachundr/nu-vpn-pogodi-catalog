@@ -98,7 +98,7 @@ def probe_node(session, deadline):
     if user or password:
         proxy = f"{scheme}://{user}:{password}@{host}:{port}"
     config = f'proxy = "{proxy}"\nsilent\nmax-time = {timeout}\n'
-    cmd = [_curl_path(), "-s", "-K", "-", "--max-time", str(timeout), PROBE_URL]
+    cmd = [_curl_path(), "-s", "--ssl-no-revoke", "-K", "-", "--max-time", str(timeout), PROBE_URL]
 
     started = time.monotonic()
     proc = _curl(cmd, config)
@@ -122,7 +122,7 @@ def direct_ip():
     """Прямой (без прокси) GET https://api.ipify.org. None при сбое."""
     timeout = int(BASELINE_TIMEOUT)
     config = f'url = "{PROBE_URL}"\nmax-time = {timeout}\n'
-    cmd = [_curl_path(), "-s", "-K", "-"]
+    cmd = [_curl_path(), "-s", "--ssl-no-revoke", "-K", "-"]
     try:
         proc = _curl(cmd, config)
     except OSError:
